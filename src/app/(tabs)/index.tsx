@@ -1,4 +1,4 @@
-import { Alert, Text, View, Pressable, StyleSheet, TextInput } from "react-native";
+import { Alert, Text, View, Pressable, StyleSheet, TextInput, ScrollView } from "react-native";
 import { useEffect, useCallback, useState } from 'react';
 
 import getModel from '@/services/getModel'; 
@@ -35,12 +35,7 @@ export default function Index() {
   }, [progress]);
 
   const modelSetup = useCallback(async () => {
-    if (status === 'done') {
-      return;
-    }
-    if (status === 'error') {
-      return;
-    }
+    if (status === 'done' || status === 'error') return;
     const { downloadModel } = modelState;
     setLoading(true);
     setStatus('downloading');
@@ -67,59 +62,60 @@ export default function Index() {
   let content: React.ReactNode;
   if (status === 'idle') {
     content = (
-      <>
-        <Text>Need to check if the model is downloaded.</Text>
-        <Pressable onPress={() => modelSetup()} disabled={loading}>
-          <Text>Download model</Text>
+      <View style={styles.centered}>
+        <Text style={styles.label}>Download the model to get started.</Text>
+        <Pressable onPress={modelSetup} disabled={loading} style={styles.primaryButton}>
+          <Text style={styles.buttonText}>{loading ? 'Downloading…' : 'Download Model'}</Text>
         </Pressable>
-      </>
+      </View>
     );
   } else if (status === 'downloading') {
     content = (
-      <>
-        <Text>Model Download Progress</Text>
-        <View style={styles.progressBar}>
-          <View style={[styles.progressValue, {width: 250 * progress / 100}]}>
-          </View>
+      <View style={styles.centered}>
+        <Text style={styles.label}>Model Download Progress</Text>
+        <View style={styles.progressTrack}>
+          <View style={[styles.progressFill, { width: `${progress}%` }]} />
         </View>
-      </>
-    )
+        <Text style={styles.percentText}>{Math.round(progress)}%</Text>
+      </View>
+    );
   } else if (status === 'done') {
     content = (
-      <>
+      <View style={styles.chatContainer}>
         <TextInput
           style={styles.input}
-          placeholder="Ask a Japanese question..."
+          placeholder="Ask a Japanese question…"
           value={userInput}
           onChangeText={setUserInput}
           multiline
+          editable={!generating}
         />
-        <Pressable onPress={() => onGenerate()} disabled={generating}>
-          <Text>
-            {generating ? 'Generating...' : 'Generate'}
-          </Text>
+        <Pressable onPress={onGenerate} disabled={generating || !userInput.trim()} style={styles.primaryButton}>
+          <Text style={styles.buttonText}>{generating ? 'Generating…' : 'Ask'}</Text>
         </Pressable>
         {aiResponse ? (
-          <View style={styles.responseBox}>
-            <Text>{aiResponse}</Text>
+          <View style={styles.responseContainer} pointerEvents="box-none">
+            <ScrollView contentContainerStyle={styles.responseContent}>
+              <Text style={styles.responseText}>{aiResponse}</Text>
+            </ScrollView>
           </View>
         ) : null}
-      </>
-    )
+      </View>
+    );
   } else {
     content = (
-      <>
-        <Text>Failed to download</Text>
-        <Pressable onPress={() => modelSetup()} disabled={loading}>
-          <Text>Retry</Text>
+      <View style={styles.centered}>
+        <Text style={[styles.label, styles.errorText]}>Failed to download.</Text>
+        <Pressable onPress={modelSetup} disabled={loading} style={styles.primaryButton}>
+          <Text style={styles.buttonText}>{loading ? 'Retrying…' : 'Retry'}</Text>
         </Pressable>
-      </>
-    )
+      </View>
+    );
   }
 
   return (
     <View style={styles.container}>
-    {content}
+      {content}
     </View>
   );
 }
@@ -127,38 +123,81 @@ export default function Index() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    alignItems: "center",
-    justifyContent: "center",
   },
-  progressBar: {
-    width: 250,
-    height: 16,
-    overflow: 'hidden',
-    backgroundColor: '#090909',
-    borderRadius: 15,
+  centered: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 20,
   },
-  progressValue: {
-    flexShrink: 0,
-    height: 16,
+  label: {
+    fontSize: 16,
+    textAlign: 'center',
+    color: '#666',
+  },
+  errorText: {
+    color: '#E53935',
+  },
+  primaryButton: {
+    paddingVertical: 14,
+    paddingHorizontal: 32,
+    borderRadius: 28,
     backgroundColor: '#0000CC',
-    borderRadius: 15,
+    alignItems: 'center',
+    minWidth: 180,
+  },
+  buttonText: {
+    fontSize: 16,
+    fontWeight: '600',
+    color: '#FFF',
+  },
+  progressTrack: {
+    width: 260,
+    height: 12,
+    borderRadius: 6,
+    backgroundColor: '#E0E0E0',
+    overflow: 'hidden',
+  },
+  progressFill: {
+    height: '100%',
+    backgroundColor: '#0000CC',
+    borderRadius: 6,
+  },
+  percentText: {
+    fontSize: 14,
+    color: '#888',
+    marginTop: 8,
+  },
+  chatContainer: {
+    flex: 1,
+    padding: 16,
+    gap: 12,
   },
   input: {
-    width: 280,
+    width: '100%',
     minHeight: 80,
-    borderColor: '#ccc',
-    borderWidth: 1,
-    borderRadius: 8,
-    padding: 12,
-    marginBottom: 16,
-    fontSize: 16,
-  },
-  responseBox: {
-    width: 300,
-    minHeight: 60,
+    maxHeight: 140,
     backgroundColor: '#F5F5F5',
-    borderRadius: 8,
+    borderRadius: 16,
+    padding: 14,
+    fontSize: 16,
+    textAlignVertical: 'top',
+    color: '#111',
+  },
+  responseContainer: {
+    flex: 1,
+    backgroundColor: '#F0F0FF',
+    borderRadius: 16,
+    borderWidth: 1,
+    borderColor: '#DADAFE',
+    marginTop: 4,
+  },
+  responseContent: {
     padding: 12,
-    marginTop: 16,
-  }
+  },
+  responseText: {
+    fontSize: 15,
+    lineHeight: 22,
+    color: '#222',
+  },
 });
