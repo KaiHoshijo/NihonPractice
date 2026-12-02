@@ -1,5 +1,5 @@
 import { File, Paths } from 'expo-file-system';
-import { useMemo, useCallback, useEffect, useState } from 'react';
+import { useMemo, useCallback, useState } from 'react';
 
 type Props = {
     modelUrl: string,
@@ -14,20 +14,12 @@ type Output = {
 };
 
 export function GetModel({ modelUrl, modelFilename }: Props): Output {
-    const [progress, setProgress] = useState(0);
-    const [fileUri, setFileUri] = useState('');
     const file = useMemo(() => new File(Paths.document, modelFilename), [modelFilename]);
+    const [fileUri, setFileUri] = useState(file.exists ? file.uri : '');
+    const [progress, setProgress] = useState(fileUri ? 100 : 0);
 
     // Build hugging face URL
     const downloadUrl = `${modelUrl}${modelFilename}`;
-
-    // Restore existing model from disk (runs after render, not during)
-    useEffect(() => {
-        if (file.exists) {
-            setFileUri(file.uri);
-            setProgress(100);
-        }
-    }, []);
 
     const downloadModel = useCallback(async () => {
         // Download the model
@@ -63,11 +55,4 @@ export function GetModel({ modelUrl, modelFilename }: Props): Output {
     };
 
     return { progress, fileUri, downloadModel: downloadModel, resetState };
-}
-
-export function DeleteModel(modelFilename: string) {
-  const file = new File(Paths.document, modelFilename);
-  if (file.exists) {
-    file.delete();
-  }
 }
