@@ -1,46 +1,42 @@
 import { Alert, Text, View, Pressable, StyleSheet, TextInput, ScrollView } from "react-native";
-import { useEffect, useCallback, useState } from 'react';
+import { useCallback, useState } from 'react';
 
-import getModel from '@/services/getModel'; 
-import askModel from '@/services/initModel'; 
+import { GetModel } from '@/services/getModel'; 
+import { askModel } from '@/services/initModel'; 
 
 import { LFM } from '@/constants/models';
 
 export default function Index() {
   const [loading, setLoading] = useState(false);
-  const [status, setStatus] = useState<'idle' | 'downloading' | 'done' | 'error'>('idle');
   const [userInput, setUserInput] = useState('');
   const [aiResponse, setAiResponse] = useState('');
   const [generating, setGenerating] = useState(false);
+  // const [displayStatus, setStatus] = useState('idle');
 
-  const modelState = getModel({
+  const modelState = GetModel({
     modelUrl: LFM.model_url,
     modelFilename: LFM.model_filename,
   });
-  const { progress, fileUri } = modelState;
-  if (progress === 100) {
-    setStatus('done');
+  const { progress, fileUri, resetState } = modelState;
+
+  let displayStatus = 'idle';
+  if (loading) {
+    displayStatus = 'downloading';
+  }
+  if (progress >= 100) {
+    displayStatus = 'done';
+  } else if (progress === -1) {
+    displayStatus = 'error';
   }
 
-  useEffect(() => {
-    if (status === 'downloading') {
-      if (progress === 100) {
-        setStatus('done');
-        setLoading(false);
-      } else if (progress === -1) {
-        setStatus('error');
-        setLoading(false);
-      }
-    }
-  }, [progress]);
-
   const modelSetup = useCallback(async () => {
-    if (status === 'done' || status === 'error') return;
+    if (displayStatus === 'done' || displayStatus === 'error') {
+      return;
+    }
     const { downloadModel } = modelState;
     setLoading(true);
-    setStatus('downloading');
-    downloadModel();
-  }, [status, modelState]);
+    await downloadModel();
+  }, [displayStatus, modelState]);
 
   const onGenerate = useCallback(async () => {
     if (!fileUri) return;
@@ -52,15 +48,15 @@ export default function Index() {
         userContent: userInput,
         setText: setAiResponse,
       });
-    } catch (err) {
-      Alert.alert('Error', 'Model generation failed.');
+    } catch (e) {
+      Alert.alert('Error', `Model generation failed due to ${e}`);
     } finally {
       setGenerating(false);
     }
   }, [fileUri, userInput]);
 
   let content: React.ReactNode;
-  if (status === 'idle') {
+  if (displayStatus === 'idle') {
     content = (
       <View style={styles.centered}>
         <Text style={styles.label}>Download the model to get started.</Text>
@@ -69,7 +65,7 @@ export default function Index() {
         </Pressable>
       </View>
     );
-  } else if (status === 'downloading') {
+  } else if (displayStatus === 'downloading') {
     content = (
       <View style={styles.centered}>
         <Text style={styles.label}>Model Download Progress</Text>
@@ -79,12 +75,13 @@ export default function Index() {
         <Text style={styles.percentText}>{Math.round(progress)}%</Text>
       </View>
     );
-  } else if (status === 'done') {
+  } else if (displayStatus === 'done') {
     content = (
       <View style={styles.chatContainer}>
         <TextInput
           style={styles.input}
           placeholder="Ask a Japanese question…"
+          placeholderTextColor="#777777"
           value={userInput}
           onChangeText={setUserInput}
           multiline
@@ -92,6 +89,9 @@ export default function Index() {
         />
         <Pressable onPress={onGenerate} disabled={generating || !userInput.trim()} style={styles.primaryButton}>
           <Text style={styles.buttonText}>{generating ? 'Generating…' : 'Ask'}</Text>
+        </Pressable>
+        <Pressable onPress={() => {resetState(); setLoading(false);}} style={styles.primaryButton}>
+          <Text style={styles.buttonText}>Delete Model</Text>
         </Pressable>
         {aiResponse ? (
           <View style={styles.responseContainer} pointerEvents="box-none">
@@ -172,6 +172,7 @@ const styles = StyleSheet.create({
     flex: 1,
     padding: 16,
     gap: 12,
+    backgroundColor: '#a9a9a9',
   },
   input: {
     width: '100%',
@@ -182,7 +183,7 @@ const styles = StyleSheet.create({
     padding: 14,
     fontSize: 16,
     textAlignVertical: 'top',
-    color: '#111',
+    color: '#000000',
   },
   responseContainer: {
     flex: 1,
