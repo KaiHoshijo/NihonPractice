@@ -1,5 +1,5 @@
-import { SQLiteProvider } from 'expo-sqlite';
-import { StyleSheet, View, Pressable, Text } from 'react-native';
+import { useSQLiteContext } from 'expo-sqlite';
+import { StyleSheet, ScrollView, Pressable, Text } from 'react-native';
 import { useState, useEffect } from 'react';
 
 import { NLevel, Grammar } from '@/types/jlpt';
@@ -10,12 +10,13 @@ type ButtonsProp = {
 };
 
 type ButtonProp = {
-  pattern: string
+  pattern: string;
+  onClick: () => void;
 };
 
-function GrammarButton({ pattern }: ButtonProp) {
+function GrammarButton({ pattern, onClick }: ButtonProp) {
   return (
-    <Pressable onPress={() => alert(`trying to learn pattern ${pattern}`)}>
+    <Pressable onPress={onClick}>
       <Text style={styles.button}>{pattern}</Text>
     </Pressable>
   );
@@ -23,36 +24,48 @@ function GrammarButton({ pattern }: ButtonProp) {
 
 export default function GrammarButtons({ level }: ButtonsProp) {
   const [rows, setRows] = useState<Grammar[]>([]);
+  const db = useSQLiteContext();
 
   useEffect(() => {
     const getRows = async () => {
-      const results = await GetGrammar(level);
-
+      if (!db) return;
+      const results = await GetGrammar(db, level);
       setRows(results);
     };
 
     getRows();
-  }, [level]);
+  }, [level, db]);
 
   return (
-    <SQLiteProvider
-      databaseName="jlpt.db"
-      assetSource={{ assetId: require('./assets/openjlpt.db') }} >
-      <View>
-        {
-          rows.map((row) => (
-            <GrammarButton key={row.romaji} pattern={row.pattern} />
-          ))
-        } 
-      </View>
-    </SQLiteProvider>
+    <ScrollView style={styles.container} contentContainerStyle={styles.contentContainer}>
+      {
+        rows.map((row) => (
+          <GrammarButton
+            key={row.romaji}
+            pattern={row.pattern}
+            onClick={() => alert(`trying to learn pattern ${row.pattern}`)}
+          />
+        ))
+      } 
+    </ScrollView>
   );
 }
 
 const styles = StyleSheet.create({
-  button: {
-    backgroundColor: '#BC00CD',
-    borderRadius: '30',
-    color: '#FFFFFF',
+  container: {
+    flex: 1,
+    backgroundColor: '#FFFFFF',
   },
-})
+  contentContainer: {
+    gap: 5,
+  },
+  button: {
+    backgroundColor: '#BC002D',
+    borderRadius: 30,
+    color: '#FFFFFF',
+    fontSize: 30,
+    padding: 20,
+    flexShrink: 1,
+    textAlign: 'center',
+  },
+});
