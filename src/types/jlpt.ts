@@ -3,6 +3,8 @@ export interface Grammar {
   pattern: string;
   meaning: string;
   examples: string[];
+  formation: string;
+  level: string;
 };
 
 export enum NLevel {

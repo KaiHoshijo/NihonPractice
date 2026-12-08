@@ -9,3 +9,20 @@ export function GetGrammar(db: SQLiteDatabase, level: NLevel): Promise<Grammar[]
 
   return rows;
 }
+
+export function GetGrammarPatterns(db: SQLiteDatabase, pattern: string): Promise<Grammar[]> {
+  // Check if pattern has alternatives
+  if (pattern.includes('(')) {
+    const rows = db.getAllAsync<Grammar>(
+      `SELECT romaji, pattern, meaning, examples, formation, level FROM grammar
+       WHERE pattern='%?%'`, [pattern.slice(pattern.indexOf('('))]
+    );
+    return rows;
+  }
+
+  const rows = db.getAllAsync<Grammar>(
+    `SELECT romaji, pattern, meaning, examples, formation, level FROM grammar
+     WHERE pattern=?`, [pattern]
+  );
+  return rows;
+}

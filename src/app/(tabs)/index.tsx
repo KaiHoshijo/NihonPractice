@@ -24,7 +24,7 @@ export default function Index() {
     displayStatus = 'downloading';
   }
   if (progress >= 100) {
-    displayStatus = 'done';
+    // displayStatus = 'done';
   } else if (progress === -1) {
     displayStatus = 'error';
   }
@@ -43,11 +43,11 @@ export default function Index() {
     setGenerating(true);
     setAiResponse('');
     try {
-      await askModel({
-        modelPath: fileUri,
-        userContent: userInput,
-        setText: setAiResponse,
+      const response = await askModel({
+        systemPrompt: 'You are a Japanese tutor. Respond in English and maintain a N5 level when answering the question',
+        messages: [ { role: 'user', 'content': userInput } ] 
       });
+      setAiResponse(response);
     } catch (e) {
       Alert.alert('Error', `Model generation failed due to ${e}`);
     } finally {
