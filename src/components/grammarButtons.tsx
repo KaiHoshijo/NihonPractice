@@ -1,5 +1,5 @@
 import { useSQLiteContext } from 'expo-sqlite';
-import { StyleSheet, ScrollView, Pressable, Text } from 'react-native';
+import { ActivityIndicator, StyleSheet, ScrollView, Pressable, Text, View } from 'react-native';
 import { useState, useEffect, useTransition } from 'react';
 
 import { NLevel, Grammar } from '@/types/jlpt';
@@ -57,21 +57,34 @@ export default function GrammarButtons({ level }: ButtonsProp) {
 
   return (
     <ScrollView style={styles.container} contentContainerStyle={styles.contentContainer}>
-      {rows.map((row) => (
-          <GrammarButton
-            key={row.romaji ?? row.pattern}
-            pattern={row.pattern}
-            onClick={() => handleClick(row)}
-          />
-        ))
-      } 
-      {grammarText.explanation.length > 0 && (
-          <GrammarPage
-            text={grammarText}
-            pattern={selectedPattern}
-            level={selectedLevel as NLevel} />
-        )
-      }
+      {/* Loading Card */}
+      {isPending && (
+        <View style={styles.loadingCard}>
+          <Text style={styles.loadingPattern}>{selectedPattern || 'Loading...'}</Text>
+          <Text style={styles.loadingLevel}>{selectedLevel || ''} JLPT</Text>
+          <ActivityIndicator size="large" color="#BC002D" />
+          <Text style={styles.loadingText}>Generating explanation...</Text>
+        </View>
+      )}
+
+      {/* Content (grayed out while loading) */}
+      <View style={[styles.contentWrapper, { opacity: isPending ? 0.3 : 1 }]}>
+        {rows.map((row) => (
+            <GrammarButton
+              key={row.romaji ?? row.pattern}
+              pattern={row.pattern}
+              onClick={() => handleClick(row)}
+            />
+          ))
+        } 
+        {grammarText.explanation.length > 0 && (
+            <GrammarPage
+              text={grammarText}
+              pattern={selectedPattern}
+              level={selectedLevel as NLevel} />
+          )
+        }
+      </View>
     </ScrollView>
   );
 }
@@ -83,11 +96,36 @@ const styles = StyleSheet.create({
   },
   contentContainer: {
     gap: 5,
+    paddingTop: 16,
+  },
+  loadingCard: {
+    marginTop: 16,
+    padding: 16,
+    backgroundColor: '#F0F0F0',
+    borderRadius: 8,
+    alignItems: 'center',
+  },
+  loadingPattern: {
+    fontSize: 24,
+    fontWeight: 'bold',
+  },
+  loadingLevel: {
+    color: '#666',
+    marginBottom: 12,
+  },
+  loadingText: {
+    marginTop: 8,
+    fontSize: 14,
+    color: '#777',
+  },
+  contentWrapper: {
+    gap: 5,
+    marginTop: 10,
   },
   button: {
     backgroundColor: '#BC002D',
     borderRadius: 30,
-    color: '#FFFFFF',
+    color: '#FFF',
     fontSize: 30,
     padding: 20,
     flexShrink: 1,
