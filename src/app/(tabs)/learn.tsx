@@ -1,39 +1,46 @@
-import { StyleSheet, View, Text, Pressable } from 'react-native';
-import { useState } from 'react';
+import { StyleSheet, ScrollView, View, Text, Pressable } from 'react-native';
 
 import GrammarButtons from '@/components/grammarButtons';
 import { NLevel } from '@/types/jlpt';
 
 export default function Learn() {
-  const [N5, setN5] = useState<boolean>(false);
+  // Need a level for all N levels
+  const levels = new Map<NLevel, boolean>();
+  if (levels.size === 0) {
+    Object.values(NLevel).forEach((level) => {
+      levels.set(level, false);
+    });
+  }
 
   return (
-    <View style={styles.container}>
-    {
-      N5 ? (
-        <>
-          <View style={styles.header}>
-            <View style={styles.sideColumn}>
-            <Pressable onPress={() => setN5(false)} style={styles.backButton}>
-              <Text style={styles.backText}>Back</Text>
-            </Pressable>
+    <ScrollView style={styles.container}>
+      {
+        Array.from(levels).map(([level, enabled]) => {
+          return (enabled ? (
+            <>
+              <View style={styles.header}>
+                <View style={styles.sideColumn}>
+                <Pressable onPress={() => levels.set(level, false)} style={styles.backButton}>
+                  <Text style={styles.backText}>Back</Text>
+                </Pressable>
+                </View>
+                <View style={styles.centerColumn}>
+                  <Text style={styles.text}>{level}</Text>
+                </View>
+                <View style={styles.sideColumn} />
+              </View>
+              <GrammarButtons level={level} />
+            </>
+          ) : (
+            <View style={styles.levelContainer}>
+              <Pressable onPress={() => levels.set(level, true)} disabled={enabled}>
+                <Text style={styles.button}>{level}</Text>
+              </Pressable>
             </View>
-            <View style={styles.centerColumn}>
-              <Text style={styles.text}>N5</Text>
-            </View>
-            <View style={styles.sideColumn} />
-          </View>
-          <GrammarButtons level={NLevel.N5} />
-        </>
-      ) : (
-        <View style={styles.levelContainer}>
-          <Pressable onPress={() => setN5(true)} disabled={N5}>
-            <Text style={styles.button}>N5</Text>
-          </Pressable>
-        </View>
-      )
-    }
-    </View>
+          )
+        )})
+      }
+    </ScrollView>
   );
 }
 

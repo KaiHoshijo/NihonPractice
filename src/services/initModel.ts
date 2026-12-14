@@ -11,7 +11,7 @@ type Props = {
 const contexts = new Map<string, LlamaContext>();
 
 async function getContext(modelKey: string | null): Promise<LlamaContext> {
-  const key: string = modelKey ?? 'lfm';
+  const key: string = modelKey ?? 'qwen';
   const ctx = contexts.get(key);
   if (ctx) {
     return ctx;

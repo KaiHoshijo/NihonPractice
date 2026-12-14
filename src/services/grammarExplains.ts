@@ -1,5 +1,5 @@
 import { askModel, releaseModel } from '@/services/initModel';
-import { grammarPromptTemplate, reviewerPromptTemplate, revisionPromptTemplate, expansionPromptTemplate } from '@/constants/prompts';
+import { grammarPromptTemplate } from '@/constants/prompts';
 import { Grammar } from '@/types/jlpt';
 import { modelMappings } from '@/constants/models';
 
@@ -38,50 +38,56 @@ export async function ExplainGrammar(pattern: string, pattern_rows: Grammar[]): 
 
   let response = JSON.parse(await askModel({ systemPrompt: grammarPrompt }));
 
-  if (response.explanation.length < 80) {
-    const expansionPrompt = fillTemplate(expansionPromptTemplate, {
-      pattern: grammar.pattern
-    });
-    
-    const expandedResponse = await askModel({ systemPrompt: grammarPrompt, messages: [{ role: 'user', content: expansionPrompt }] })
-
-    response = JSON.parse(expandedResponse);
+  let validExamples = response?.examples.every((example: {japanese: string, english: string}) => example.japanese !== undefined && example.english !== undefined);
+  while (response?.examples === undefined || !validExamples) {
+    response = JSON.parse(await askModel({ systemPrompt: grammarPrompt }));
+    validExamples = response?.examples.every((example: {japanese: string, english: string}) => example.japanese !== undefined && example.english !== undefined);
   }
+
+  // if (response.explanation.length < 80) {
+  //   const expansionPrompt = fillTemplate(expansionPromptTemplate, {
+  //     pattern: grammar.pattern
+  //   });
+    
+  //   const expandedResponse = await askModel({ systemPrompt: grammarPrompt, messages: [{ role: 'user', content: expansionPrompt }] })
+
+  //   response = JSON.parse(expandedResponse);
+  // }
 
   let { explanation, examples } = response;
 
-  for (let i = 0; i < 3; i++) {
-    const reviewerPrompt = fillTemplate(reviewerPromptTemplate, {
-      pattern: grammar.pattern,
-      level: grammar.level,
-      meaning: grammar.meaning,
-      explanation: explanation,
-      examples: JSON.stringify(examples), 
-    });
-    const reviewerResponse = await askModel({ systemPrompt: reviewerPrompt })
-    const { status, reasoning, needs_fixes } = JSON.parse(reviewerResponse);
+  // for (let i = 0; i < 3; i++) {
+  //   const reviewerPrompt = fillTemplate(reviewerPromptTemplate, {
+  //     pattern: grammar.pattern,
+  //     level: grammar.level,
+  //     meaning: grammar.meaning,
+  //     explanation: explanation,
+  //     examples: JSON.stringify(examples), 
+  //   });
+  //   const reviewerResponse = await askModel({ systemPrompt: reviewerPrompt })
+  //   const { status, reasoning, needs_fixes } = JSON.parse(reviewerResponse);
 
-    if (status === 'pass') {
-      break;
-    } else {
-      const revisionPrompt = fillTemplate(revisionPromptTemplate, {
-        pattern: grammar.pattern,
-        romaji: grammar.romaji,
-        level: grammar.level,
-        meaning: grammar.meaning,
-        reasoning: reasoning,
-        needs_fixes: needs_fixes.join(', ')
-      })
-      const newResponse = await askModel({ systemPrompt: revisionPrompt })
-      const parsedResponse = JSON.parse(newResponse);
-      explanation = parsedResponse.explanation;
-      examples = parsedResponse.examples;
-    }
-  }
+  //   if (status === 'pass') {
+  //     break;
+  //   } else {
+  //     const revisionPrompt = fillTemplate(revisionPromptTemplate, {
+  //       pattern: grammar.pattern,
+  //       romaji: grammar.romaji,
+  //       level: grammar.level,
+  //       meaning: grammar.meaning,
+  //       reasoning: reasoning,
+  //       needs_fixes: needs_fixes.join(', ')
+  //     })
+  //     const newResponse = await askModel({ systemPrompt: revisionPrompt })
+  //     const parsedResponse = JSON.parse(newResponse);
+  //     explanation = parsedResponse.explanation;
+  //     examples = parsedResponse.examples;
+  //   }
+  // }
 
-  const lfm = modelMappings.get('lfm');
-  if (lfm) {
-    releaseModel(lfm);
+  const model = modelMappings.get('qwen');
+  if (model) {
+    releaseModel(model);
   }
   return { explanation, examples }
 }
