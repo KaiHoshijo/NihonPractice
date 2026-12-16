@@ -14,17 +14,24 @@ type Props = {
 export default function GrammarPage({ pattern, level, text }: Props) {
   const [discussOpen, setDiscussOpen] = React.useState(false);
 
-  const systemPrompt = `You are a helpful Japanese grammar assistant. Help the user understand the following JLPT ${level} grammar pattern.
+  const systemPrompt = `You are an expert Japanese grammar tutor helping a student study for the JLPT ${level}.
 
-Grammar Pattern: ${pattern}
+## Grammar Pattern
+${pattern}
 
-Explanation: ${text.explanation}
+## Explanation
+${text.explanation}
 
-Examples:
+## Example Sentences
 ${text.examples.map((e) => e.japanese + '\n' + e.english).join('\n\n')}
 
-Keep the response brief (i.e. under 200 words).
-`;
+## Instructions
+- Respond in clear, plain English unless the question involves Japanese text.
+- Build on the explanation and examples above—do not repeat them verbatim.
+- When explaining grammar, break things down step by step (meaning → structure → usage nuance).
+- Give a new example sentence whenever it helps clarify a point, and always provide its English translation.
+- Keep answers concise: prefer 2–4 short paragraphs over long ones.
+- If the user asks something outside JLPT grammar, politely redirect to help them with their studying.`;
 
   return (
     <ScrollView contentContainerStyle={styles.contentContainer}>
