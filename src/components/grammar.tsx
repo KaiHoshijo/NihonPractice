@@ -2,8 +2,7 @@ import { StyleSheet, View, Text, ScrollView, Pressable } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import React from 'react';
 
-import { Response } from '@/services/grammarExplains';
-import { NLevel } from '@/types/jlpt';
+import { NLevel, Response } from '@/types/jlpt';
 import DiscussPanel from '@/components/discussPanel';
 
 type Props = {
@@ -22,7 +21,10 @@ Grammar Pattern: ${pattern}
 Explanation: ${text.explanation}
 
 Examples:
-${text.examples.map((e) => e.japanese + '\n' + e.english).join('\n\n')}`;
+${text.examples.map((e) => e.japanese + '\n' + e.english).join('\n\n')}
+
+Keep the response brief (i.e. under 200 words).
+`;
 
   return (
     <ScrollView contentContainerStyle={styles.contentContainer}>

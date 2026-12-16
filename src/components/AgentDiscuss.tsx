@@ -1,4 +1,4 @@
-import { ScrollView, View, Text, TextInput, StyleSheet, Pressable } from 'react-native';
+import { ScrollView, View, Text, TextInput, StyleSheet, Pressable, KeyboardAvoidingView, Platform } from 'react-native';
 import { useState } from 'react';
 
 import { askModel } from '@/services/initModel';
@@ -35,17 +35,26 @@ export default function AgentDiscuss({ systemPrompt, maxMessages }: AgentDiscuss
 
   const askQuestion = async () => {
     setLoading(true);
-    const updated: { role: 'user' | 'assistant', content: string }[] = [...messages, { role: 'user', content: inputString }];
-    const response = await askModel({ systemPrompt: systemPrompt, messages: updated });
-    setMessages(prevItems => [...updated, { role: 'assistant', content: response }]);
+    const userMessage: { role: 'user' | 'assistant', content: string } = { role: 'user', content: inputString };
+    setMessages(prevItems => [...prevItems, userMessage]);
+    setInput('');
+    
+    const conversation: { role: 'user' | 'assistant', content: string }[] = [...messages, userMessage];
+    const response = await askModel({ systemPrompt: systemPrompt, messages: conversation });
+    setMessages(prevItems => [...prevItems, { role: 'assistant', content: response }]);
     setLoading(false);
   }
 
   return (
-    <View style={styles.container}>
+    <KeyboardAvoidingView
+      style={styles.container}
+      behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+      keyboardVerticalOffset={Platform.OS === 'ios' ? 90 : 0}
+    >
       <ScrollView
         contentContainerStyle={styles.scrollContent}
         showsVerticalScrollIndicator={false}
+        keyboardShouldPersistTaps="handled"
       >
         {messages.map(({role, content}, index) => (
           role === 'user' ? (<UserMessage content={content} key={index} />) : (<AgentMessage content={content} key={index} />)
@@ -57,6 +66,7 @@ export default function AgentDiscuss({ systemPrompt, maxMessages }: AgentDiscuss
           onChangeText={setInput}
           value={inputString}
           placeholder="Enter your questions here..."
+          placeholderTextColor="#888888"
           blurOnSubmit
         />
         <Pressable
@@ -67,7 +77,7 @@ export default function AgentDiscuss({ systemPrompt, maxMessages }: AgentDiscuss
           <Text style={[styles.send, { color: '#000000' }]}>{isLoading ? '...' : 'Send'}</Text>
         </Pressable>
       </View>
-    </View>
+    </KeyboardAvoidingView>
   );
 }
 

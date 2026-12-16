@@ -41,20 +41,26 @@ export function SidePanel({ visible, onClose, children }: SidePanelProps) {
       onRequestClose={handleClose}
     >
       {visible && (
-        <>
+        <View style={styles.overlay}>
           <Pressable style={styles.backdrop} onPress={handleClose} />
           <Animated.View
             style={[styles.panel, { transform: [{ translateX: slideAnim }]} ]}
           >
             {children}
           </Animated.View>
-        </>
+        </View>
       )}
     </Modal>
   );
 }
 
 const styles = StyleSheet.create({
+  overlay: {
+    flex: 1,
+    flexDirection: 'row',
+    justifyContent: 'flex-end',
+    backgroundColor: 'rgba(0, 0, 0, 0.4)',
+  },
   backdrop: {
     flex: 1,
   },
