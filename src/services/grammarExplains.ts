@@ -1,12 +1,7 @@
 import { askModel, releaseModel } from '@/services/initModel';
 import { grammarPromptTemplate } from '@/constants/prompts';
-import { Grammar } from '@/types/jlpt';
+import { Grammar, Response } from '@/types/jlpt';
 import { modelMappings } from '@/constants/models';
-
-export type Response = {
-  explanation: string;
-  examples: { japanese: string; english: string }[];
-}
 
 function fillTemplate(template: string, data: Record<string, string>): string {
   return template.replace(/\{(\w+)\}/g, (_, key) => data[key] ?? `{${key}}`);
@@ -31,11 +26,10 @@ export async function ExplainGrammar(pattern: string, pattern_rows: Grammar[]): 
     pattern: grammar.pattern,
     romaji: grammar.romaji || '',
     meaning: grammar.meaning,
-    formation: grammar.formation,
+    formation: grammar?.formation ?? 'No formation data available.',
     other_meanings: other_meanings.join(', '),
-    examples: grammar.examples.join(', ')
+    examples: grammar.examples
   });
-
   let response = JSON.parse(await askModel({ systemPrompt: grammarPrompt }));
 
   let validExamples = response?.examples.every((example: {japanese: string, english: string}) => example.japanese !== undefined && example.english !== undefined);

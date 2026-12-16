@@ -1,10 +1,11 @@
+import { File, Paths } from 'expo-file-system';
 import { initLlama, LlamaContext } from 'llama.rn';
 
 import { modelMappings } from '@/constants/models'
 
 type Props = {
   systemPrompt: string;
-  messages?: { role: 'system' | 'user', content: string }[];
+  messages?: { role: 'system' | 'user' | 'assistant', content: string }[];
   modelKey?: string;
 }
 
@@ -21,10 +22,13 @@ async function getContext(modelKey: string | null): Promise<LlamaContext> {
   if (!modelName) {
     throw new Error(`${key} is not found within known models`);
   }
-
+  const file = new File(Paths.document, modelName);
+  if (!file.exists) {
+    throw new Error('${modelName} is not known in the files')
+  }
   const model = await initLlama({
-      model: modelName,
-      n_ctx: 4096,
+      model: file.uri,
+      n_ctx: 8192,
       n_gpu_layers: 99,
       use_mlock: true
     });
@@ -44,10 +48,21 @@ export async function askModel({ systemPrompt, messages, modelKey }: Props) {
       n_predict: 1024,
       stop: ['</s>', '<|end_of_turn|>'],
       temperature: 0.7,
+      jinja: true,
+      reasoning_format: 'deepseek',
+      chat_template_kwargs: {
+        enable_thinking: false,
+      }
     },
   );
 
-  return result.text;
+  // console.log('thinking');
+  // console.log(result.reasoning_content);
+  // console.log("response");
+  // console.log(result.text);
+  // console.log('content');
+  // console.log(result.content);
+  return result.content;
 }
 
 export async function releaseModel(key: string) {

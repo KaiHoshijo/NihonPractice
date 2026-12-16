@@ -4,7 +4,7 @@ import { useCallback, useState } from 'react';
 import { GetModel } from '@/services/getModel'; 
 import { askModel } from '@/services/initModel'; 
 
-import { LFM } from '@/constants/models';
+import { Qwen } from '@/constants/models';
 
 export default function Index() {
   const [loading, setLoading] = useState(false);
@@ -14,8 +14,8 @@ export default function Index() {
   // const [displayStatus, setStatus] = useState('idle');
 
   const modelState = GetModel({
-    modelUrl: LFM.model_url,
-    modelFilename: LFM.model_filename,
+    modelUrl: Qwen.model_url,
+    modelFilename: Qwen.model_filename,
   });
   const { progress, fileUri, resetState } = modelState;
 
@@ -24,7 +24,7 @@ export default function Index() {
     displayStatus = 'downloading';
   }
   if (progress >= 100) {
-    // displayStatus = 'done';
+    displayStatus = 'done';
   } else if (progress === -1) {
     displayStatus = 'error';
   }

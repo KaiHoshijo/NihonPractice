@@ -1,11 +1,11 @@
 import { useSQLiteContext } from 'expo-sqlite';
 import { ActivityIndicator, StyleSheet, ScrollView, Pressable, Text, View } from 'react-native';
 import { useState, useEffect, useTransition } from 'react';
+import { useRouter } from 'expo-router';
 
 import { NLevel, Grammar } from '@/types/jlpt';
-import { GetGrammar, GetGrammarPatterns } from '@/utils/JlptDb';
-import { ExplainGrammar, Response } from '@/services/grammarExplains';
-import GrammarPage from '@/components/grammar';
+import { GetGrammar, GetGrammarPatterns, SaveGrammarExplanation, GetGrammarExplanation, CreateExplanationTable } from '@/utils/JlptDb';
+import { ExplainGrammar } from '@/services/grammarExplains';
 
 type ButtonsProp = {
   level: NLevel 
@@ -26,11 +26,12 @@ function GrammarButton({ pattern, onClick }: ButtonProp) {
 
 export default function GrammarButtons({ level }: ButtonsProp) {
   const [rows, setRows] = useState<Grammar[]>([]);
-  const [grammarText, setGrammarText] = useState<Response>({ explanation: '', examples: [] });
+  // const [grammarText, setGrammarText] = useState<Response>({ explanation: '', examples: [] });
   const [selectedLevel, setSelectedLevel] = useState<NLevel | ''>('');
   const [selectedPattern, setSelectedPattern] = useState<string>('');
   const [isPending, startTransition] = useTransition();
   const db = useSQLiteContext();
+  const router = useRouter();
 
   useEffect(() => {
     const getRows = async () => {
@@ -46,11 +47,23 @@ export default function GrammarButtons({ level }: ButtonsProp) {
     startTransition(async () => {
       // Get all rows for pattern
       const pattern_rows = await GetGrammarPatterns(db, row.pattern);
-      const response = await ExplainGrammar(row.pattern, pattern_rows);
-      if (response) {
-        setGrammarText(response);
+      // Check if the pattern is known
+      const explanation = await GetGrammarExplanation(db, row.pattern);
+      if (explanation !== null) {
         setSelectedLevel(row.level as NLevel);
         setSelectedPattern(row.pattern);
+        router.navigate(({ pathname: `/explain/[pattern]`, params: { pattern: row.pattern } }))
+        return;
+      }
+      const response = await ExplainGrammar(row.pattern, pattern_rows);
+      if (response) {
+        await CreateExplanationTable(db);
+        await SaveGrammarExplanation(db, row.pattern, row.level as NLevel, response);
+        // setGrammarText(response);
+        setSelectedLevel(row.level as NLevel);
+        setSelectedPattern(row.pattern);
+        // Navigate to the new grammar page
+        router.navigate(({ pathname: `/explain/[pattern]`, params: { pattern: row.pattern } }))
       }
     })
   }
@@ -77,13 +90,6 @@ export default function GrammarButtons({ level }: ButtonsProp) {
             />
           ))
         } 
-        {grammarText.explanation.length > 0 && (
-            <GrammarPage
-              text={grammarText}
-              pattern={selectedPattern}
-              level={selectedLevel as NLevel} />
-          )
-        }
       </View>
     </ScrollView>
   );

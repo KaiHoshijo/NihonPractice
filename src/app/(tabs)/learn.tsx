@@ -1,45 +1,33 @@
 import { StyleSheet, ScrollView, View, Text, Pressable } from 'react-native';
+import { useState } from 'react';
 
 import GrammarButtons from '@/components/grammarButtons';
 import { NLevel } from '@/types/jlpt';
 
 export default function Learn() {
-  // Need a level for all N levels
-  const levels = new Map<NLevel, boolean>();
-  if (levels.size === 0) {
-    Object.values(NLevel).forEach((level) => {
-      levels.set(level, false);
-    });
-  }
+  const [selectedLevel, setSelectedLevel] = useState<NLevel | null>(null);
 
   return (
-    <ScrollView style={styles.container}>
-      {
-        Array.from(levels).map(([level, enabled]) => {
-          return (enabled ? (
-            <>
-              <View style={styles.header}>
-                <View style={styles.sideColumn}>
-                <Pressable onPress={() => levels.set(level, false)} style={styles.backButton}>
-                  <Text style={styles.backText}>Back</Text>
-                </Pressable>
-                </View>
-                <View style={styles.centerColumn}>
-                  <Text style={styles.text}>{level}</Text>
-                </View>
-                <View style={styles.sideColumn} />
-              </View>
-              <GrammarButtons level={level} />
-            </>
-          ) : (
-            <View style={styles.levelContainer}>
-              <Pressable onPress={() => levels.set(level, true)} disabled={enabled}>
-                <Text style={styles.button}>{level}</Text>
-              </Pressable>
-            </View>
-          )
-        )})
-      }
+    <ScrollView contentContainerStyle={styles.contentContainer} style={styles.container}>
+      {selectedLevel ? (
+        <>
+          <View style={styles.header}>
+            <Pressable onPress={() => setSelectedLevel(null)} style={styles.backButton}>
+              <Text style={styles.backText}>Back</Text>
+            </Pressable>
+            <Text style={styles.text}>{selectedLevel}</Text>
+          </View>
+          <GrammarButtons level={selectedLevel} />
+        </>
+      ) : (
+        Object.values(NLevel).map((level) => (
+          <View key={level} style={styles.levelContainer}>
+            <Pressable onPress={() => setSelectedLevel(level)}>
+              <Text style={styles.button}>{level}</Text>
+            </Pressable>
+          </View>
+        ))
+      )}
     </ScrollView>
   );
 }
@@ -48,29 +36,14 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: '#FFFFFF',
+  },
+  contentContainer: {
     alignItems: 'center',
+    flexGrow: 1,
   },
   levelContainer: {
     flex: 1,
     justifyContent: 'center',
-  },
-  sideColumn: {
-    flex: 2,
-  },
-  centerColumn: {
-    flex: 1,
-    alignItems: 'center',
-  },
-  backButton: {
-    padding: 20,
-  },
-  backText: {
-    fontSize: 20,
-    color: '#FFFFFF',
-  },
-  contentWrapper: {
-    alignItems: 'center',
-    gap: 20,
   },
   header: {
     width: '100%',
@@ -78,9 +51,15 @@ const styles = StyleSheet.create({
     borderBottomWidth: 1,
     borderBottomColor: '#DDD',
     alignItems: 'center',
-    // justifyContent: 'center',
     flexDirection: 'row',
     padding: 20,
+  },
+  backButton: {
+    padding: 25,
+  },
+  backText: {
+    fontSize: 20,
+    color: '#FFFFFF',
   },
   text: {
     fontSize: 50,

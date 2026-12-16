@@ -2,10 +2,23 @@ export interface Grammar {
   romaji: string;
   pattern: string;
   meaning: string;
-  examples: string[];
+  examples: string;
   formation: string;
   level: string;
 };
+
+export type Response = {
+  explanation: string;
+  examples: { japanese: string; english: string }[];
+}
+
+
+export interface Explanation {
+  pattern: string;
+  level: string;
+  explanation: string;
+  examples: string;
+}
 
 export enum NLevel {
   N5 = 'N5',
