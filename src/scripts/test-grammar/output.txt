@@ -1,0 +1,2324 @@
+Found 81 unique N5 patterns across 81 total entries.
+Will process 81 entries (skip=0, limit=Infinity).
+
+{
+  "explanation": "The は particle marks the topic of a sentence, functioning as a marker that identifies what the sentence is primarily discussing. It does not carry meaning on its own but signals that the following noun is the central subject of discussion.\n\nLearners typically first encounter は in very simple sentences describing their own identity or common objects, such as when stating their job or describing everyday items.\n\nA common mistake at this level is using は where it isn't grammatically required, such as adding it to verbs or adjectives incorrectly. However, at N5, this error is rare because beginners usually apply は only after nouns.\n\nIt's crucial to remember that は does not indicate the subject in the way that が does in more advanced grammar—it simply sets the topic for the rest of the sentence, which is the key information that follows.",
+  "examples": [
+    {"japanese": "このペンは青いです", "english": "This pen is blue."},
+    {"japanese": "あの犬は大きいです", "english": "That dog is big."},
+    {"japanese": "朝は寒いです", "english": "Morning is cold."},
+    {"japanese": "お茶は温かいです", "english": "Tea is warm."}
+  ]
+}
+
+============================================================
+Pattern: 〜は (wa)
+Level: JLPT N5
+Meaning: as for; marks the topic of the sentence
+============================================================
+The は particle marks the topic of a sentence, functioning as a marker that identifies what the sentence is primarily discussing. It does not carry meaning on its own but signals that the following noun is the central subject of discussion.
+
+Learners typically first encounter は in very simple sentences describing their own identity or common objects, such as when stating their job or describing everyday items.
+
+A common mistake at this level is using は where it isn't grammatically required, such as adding it to verbs or adjectives incorrectly. However, at N5, this error is rare because beginners usually apply は only after nouns.
+
+It's crucial to remember that は does not indicate the subject in the way that が does in more advanced grammar—it simply sets the topic for the rest of the sentence, which is the key information that follows.
+
+Examples:
+  1. このペンは青いです
+     This pen is blue.
+  2. あの犬は大きいです
+     That dog is big.
+  3. 朝は寒いです
+     Morning is cold.
+  4. お茶は温かいです
+     Tea is warm.
+============================================================
+✓ Approved
+
+{
+  "explanation": "The が particle marks the subject in Japanese sentences, emphasizing new or focal information. It helps highlight what the sentence is about, especially when introducing a previously unmentioned noun. For example, in \"The cat is sleeping,\" が specifies that \"the cat\" is the subject being discussed.\n\nUnlike the topic marker は, which introduces the general topic of a sentence, が focuses on the specific subject. This distinction is critical when using が with verbs like 好き (to like) or in questions (e.g., だれが — who), where が marks the thing being liked or the subject of the question.\n\nAt N5 level, learners first encounter が in simple sentences describing actions or states, such as statements about objects or people. It becomes common in basic questions and simple preferences, helping students distinguish between the subject and topic in their early Japanese practice.\n\nA frequent mistake is using は instead of が for the subject, especially with question words. For example, saying \"The father is coming\" with は instead of が. Remember that が is always used for the subject in questions and with preference verbs, while は marks the topic.",
+  "examples": [
+    {
+      "japanese": "ねこが寝ています。",
+      "english": "The cat is sleeping."
+    },
+    {
+      "japanese": "本が好きです。",
+      "english": "I like books."
+    },
+    {
+      "japanese": "お父さんが来ます。",
+      "english": "The father is coming."
+    },
+    {
+      "japanese": "お茶が好きです。",
+      "english": "I like tea."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜が（subject） (ga (subject))
+Level: JLPT N5
+Meaning: marks the subject; points out new or focused information
+============================================================
+The が particle marks the subject in Japanese sentences, emphasizing new or focal information. It helps highlight what the sentence is about, especially when introducing a previously unmentioned noun. For example, in "The cat is sleeping," が specifies that "the cat" is the subject being discussed.
+
+Unlike the topic marker は, which introduces the general topic of a sentence, が focuses on the specific subject. This distinction is critical when using が with verbs like 好き (to like) or in questions (e.g., だれが — who), where が marks the thing being liked or the subject of the question.
+
+At N5 level, learners first encounter が in simple sentences describing actions or states, such as statements about objects or people. It becomes common in basic questions and simple preferences, helping students distinguish between the subject and topic in their early Japanese practice.
+
+A frequent mistake is using は instead of が for the subject, especially with question words. For example, saying "The father is coming" with は instead of が. Remember that が is always used for the subject in questions and with preference verbs, while は marks the topic.
+
+Examples:
+  1. ねこが寝ています。
+     The cat is sleeping.
+  2. 本が好きです。
+     I like books.
+  3. お父さんが来ます。
+     The father is coming.
+  4. お茶が好きです。
+     I like tea.
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜を (o) pattern marks two key functions: the direct object of a verb and the route or place moved through. For example, in sentences like \"ご飯を食べます\" (I eat rice), ご飯 is the direct object being acted upon. Similarly, in \"道を歩きます\" (I walk the street), 道 represents the path traveled through. This particle is fundamental for expressing what is directly affected by a verb or where movement occurs.\n\nThis pattern is distinct from other Japanese particles like に (for destination) and で (for location). When movement *through* a place happens (e.g., walking along a street), you use を. In contrast, に marks the *final destination* (e.g., \"公園に歩きます\" is incorrect because you don’t move *to* a park to walk through it). This difference ensures clear communication between the path traveled and the endpoint.\n\nBeginners typically encounter 〜を early in their Japanese education, especially in simple sentences involving common objects (like food, books) and basic movement verbs (like walking, reading). It appears frequently in introductory textbooks and real-life conversations, helping learners build foundational sentence structures with everyday vocabulary.\n\nA critical mistake learners make is confusing 〜を with 〜に for movement contexts. For instance, saying \"公園に散歩します\" (incorrect) implies 'I take a walk *to* the park,' whereas \"公園を散歩します\" (correct) means 'I take a walk *in* the park.' Always verify whether the movement is *through* a place (use を) or *to* a place (use に) to avoid ambiguity.",
+  "examples": [
+    {
+      "japanese": "ご飯を食べます",
+      "english": "I eat rice every day."
+    },
+    {
+      "japanese": "道を歩きます",
+      "english": "I walk the street."
+    },
+    {
+      "japanese": "本を読む",
+      "english": "I read a book."
+    },
+    {
+      "japanese": "窓を閉める",
+      "english": "I close the window."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜を (o)
+Level: JLPT N5
+Meaning: marks the direct object of a verb; marks a place moved through or left
+============================================================
+The 〜を (o) pattern marks two key functions: the direct object of a verb and the route or place moved through. For example, in sentences like "ご飯を食べます" (I eat rice), ご飯 is the direct object being acted upon. Similarly, in "道を歩きます" (I walk the street), 道 represents the path traveled through. This particle is fundamental for expressing what is directly affected by a verb or where movement occurs.
+
+This pattern is distinct from other Japanese particles like に (for destination) and で (for location). When movement *through* a place happens (e.g., walking along a street), you use を. In contrast, に marks the *final destination* (e.g., "公園に歩きます" is incorrect because you don’t move *to* a park to walk through it). This difference ensures clear communication between the path traveled and the endpoint.
+
+Beginners typically encounter 〜を early in their Japanese education, especially in simple sentences involving common objects (like food, books) and basic movement verbs (like walking, reading). It appears frequently in introductory textbooks and real-life conversations, helping learners build foundational sentence structures with everyday vocabulary.
+
+A critical mistake learners make is confusing 〜を with 〜に for movement contexts. For instance, saying "公園に散歩します" (incorrect) implies 'I take a walk *to* the park,' whereas "公園を散歩します" (correct) means 'I take a walk *in* the park.' Always verify whether the movement is *through* a place (use を) or *to* a place (use に) to avoid ambiguity.
+
+Examples:
+  1. ご飯を食べます
+     I eat rice every day.
+  2. 道を歩きます
+     I walk the street.
+  3. 本を読む
+     I read a book.
+  4. 窓を閉める
+     I close the window.
+============================================================
+✓ Approved
+
+{
+  "explanation": "This grammar pattern marks precise points in time, such as clock times (e.g., 7時), specific dates (e.g., 8月), days of the week (e.g., 水曜日), and months (e.g., 3月). It functions as a temporal marker that indicates when an action occurs or a state exists, without implying duration or ongoing activity. Crucially, this pattern is used for exact moments rather than spans of time, and it attaches directly to time nouns without additional particles.",
+  "examples": [
+    {
+      "japanese": "6時に勉強します。",
+      "english": "I study at six."
+    },
+    {
+      "japanese": "水曜日に友達と遊ぶ。",
+      "english": "I play with a friend on Wednesday."
+    },
+    {
+      "japanese": "3月に旅行します。",
+      "english": "I travel in March."
+    },
+    {
+      "japanese": "午後3時に電車に乗ります。",
+      "english": "I get on the train at three in the afternoon."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜に（time） (ni (time))
+Level: JLPT N5
+Meaning: at; on; in (a specific point in time)
+============================================================
+This grammar pattern marks precise points in time, such as clock times (e.g., 7時), specific dates (e.g., 8月), days of the week (e.g., 水曜日), and months (e.g., 3月). It functions as a temporal marker that indicates when an action occurs or a state exists, without implying duration or ongoing activity. Crucially, this pattern is used for exact moments rather than spans of time, and it attaches directly to time nouns without additional particles.
+
+Examples:
+  1. 6時に勉強します。
+     I study at six.
+  2. 水曜日に友達と遊ぶ。
+     I play with a friend on Wednesday.
+  3. 3月に旅行します。
+     I travel in March.
+  4. 午後3時に電車に乗ります。
+     I get on the train at three in the afternoon.
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜に (destination) pattern specifically indicates the endpoint where movement concludes, emphasizing the final arrival location rather than the path or direction of travel. For example, when saying \"schoolに\" (to school), it refers to the place you reach after moving, not the direction you're heading. This focus on the destination is critical for clear communication in everyday contexts like travel or routines.\n\nThis pattern is distinct from the 〜へ (direction) pattern, which highlights the path or intended direction of movement without specifying the endpoint. While へ implies 'toward' (e.g., \"schoolへ\" = 'toward school'), に clearly marks where you end up (e.g., \"schoolに\" = 'at school'). At N5, mastering this difference prevents confusion in basic movement expressions.\n\nBeginners typically encounter this pattern early when learning fundamental movement verbs like 行く (to go), 帰る (to return), and くる (to come). They first use it with simple, familiar locations such as home, school, or parks to describe daily activities.\n\nA common mistake is confusing に with へ, especially for the same locations. For instance, saying \"I go schoolに\" instead of \"I go to school\" (using に for arrival) can lead to misunderstandings. Additionally, learners might incorrectly use に for non-destination contexts like time phrases (e.g., \"at 10 o'clock\" uses に, but this is a different grammatical pattern not covered here).",
+  "examples": [
+    {
+      "japanese": "本屋に買い物に行きます",
+      "english": "I go shopping at the bookstore."
+    },
+    {
+      "japanese": "駅に着きます",
+      "english": "I arrive at the station."
+    },
+    {
+      "japanese": "おうちに帰ります",
+      "english": "I go home."
+    },
+    {
+      "japanese": "公園に散歩します",
+      "english": "I walk in the park."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜に（destination） (ni (destination))
+Level: JLPT N5
+Meaning: to; into (the destination of movement)
+============================================================
+The 〜に (destination) pattern specifically indicates the endpoint where movement concludes, emphasizing the final arrival location rather than the path or direction of travel. For example, when saying "schoolに" (to school), it refers to the place you reach after moving, not the direction you're heading. This focus on the destination is critical for clear communication in everyday contexts like travel or routines.
+
+This pattern is distinct from the 〜へ (direction) pattern, which highlights the path or intended direction of movement without specifying the endpoint. While へ implies 'toward' (e.g., "schoolへ" = 'toward school'), に clearly marks where you end up (e.g., "schoolに" = 'at school'). At N5, mastering this difference prevents confusion in basic movement expressions.
+
+Beginners typically encounter this pattern early when learning fundamental movement verbs like 行く (to go), 帰る (to return), and くる (to come). They first use it with simple, familiar locations such as home, school, or parks to describe daily activities.
+
+A common mistake is confusing に with へ, especially for the same locations. For instance, saying "I go schoolに" instead of "I go to school" (using に for arrival) can lead to misunderstandings. Additionally, learners might incorrectly use に for non-destination contexts like time phrases (e.g., "at 10 o'clock" uses に, but this is a different grammatical pattern not covered here).
+
+Examples:
+  1. 本屋に買い物に行きます
+     I go shopping at the bookstore.
+  2. 駅に着きます
+     I arrive at the station.
+  3. おうちに帰ります
+     I go home.
+  4. 公園に散歩します
+     I walk in the park.
+============================================================
+✓ Approved
+
+   progress: 5/81 | passed=5 failed=0
+{
+  "explanation": "The 〜に (place of existence) pattern indicates where something physically exists or is located. It translates to 'in', 'at', or 'on' depending on the context and the specific location. For example, when describing a stationary object or person, you use this pattern with ある or いる to show their place of existence.\n\nThis pattern does not overlap with other meanings of に, such as destination (e.g., 〜に到着する) or time (e.g., 〜にあります). Crucially, it is distinct from で, which is used for actions or processes (e.g., 'eating' happens で, not に). Since this pattern is for locations of existence, it's not used for dynamic actions like moving or doing things.\n\nN5 learners typically encounter this pattern early in their studies, often when learning basic location phrases with everyday objects like desks, rooms, or books. For instance, they might first practice sentences like 'The book is on the desk' before progressing to more complex locations.\n\nA common mistake is confusing this pattern with で, especially when describing places where actions occur. For example, saying 'The cat eats in the room' would be incorrect; instead, you say 'The cat is in the room' (部屋に猫がいます). Remember that に is for static existence, while で is for actions.",
+  "examples": [
+    {
+      "sentence": "机の上に本があります。",
+      "translation": "There is a book on the desk."
+    },
+    {
+      "sentence": "部屋の中に猫があります。",
+      "translation": "There is a cat inside the room."
+    },
+    {
+      "sentence": "田んぼの上に人がいます。",
+      "translation": "There is a person on the field."
+    },
+    {
+      "sentence": "本の上に消しゴムがあります。",
+      "translation": "There is an eraser on the book."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜に（place of existence） (ni (location))
+Level: JLPT N5
+Meaning: in; at; on (where someone or something is)
+============================================================
+The 〜に (place of existence) pattern indicates where something physically exists or is located. It translates to 'in', 'at', or 'on' depending on the context and the specific location. For example, when describing a stationary object or person, you use this pattern with ある or いる to show their place of existence.
+
+This pattern does not overlap with other meanings of に, such as destination (e.g., 〜に到着する) or time (e.g., 〜にあります). Crucially, it is distinct from で, which is used for actions or processes (e.g., 'eating' happens で, not に). Since this pattern is for locations of existence, it's not used for dynamic actions like moving or doing things.
+
+N5 learners typically encounter this pattern early in their studies, often when learning basic location phrases with everyday objects like desks, rooms, or books. For instance, they might first practice sentences like 'The book is on the desk' before progressing to more complex locations.
+
+A common mistake is confusing this pattern with で, especially when describing places where actions occur. For example, saying 'The cat eats in the room' would be incorrect; instead, you say 'The cat is in the room' (部屋に猫がいます). Remember that に is for static existence, while で is for actions.
+
+Examples:
+  1. undefined
+     undefined
+  2. undefined
+     undefined
+  3. undefined
+     undefined
+  4. undefined
+     undefined
+============================================================
+✓ Approved
+
+{
+  "explanation": "This pattern uses に to indicate the recipient of an action — the person who receives or is the target of what's being done. Unlike the direct object (which is marked by the verb's direct target), this に shows who benefits or receives the action's outcome.\n\nThis usage of に is distinct from other common meanings of に in Japanese, such as indicating destination (e.g., 町に), time (e.g., 10時に), or the object of a verb (e.g., 本を読む). Here, it exclusively marks the indirect object — the person who receives something from the action.\n\nLearners typically encounter this pattern early in Japanese lessons when studying basic verbs like あげる (to give), 貸す (to lend), 教える (to teach), or もらう (to receive). These verbs often pair with に to show who receives or gives the object.\n\nA key caveat is that this に is **not** used for the direct object. For example, in 本を読む (read a book), 本 is the direct object, not marked with に. Another common mistake is confusing this with verbs like 会う (to meet), where に shows the person you meet with.",
+  "examples": [
+    {
+      "japanese": "友達にメッセージを送りました。",
+      "english": "I sent a message to my friend."
+    },
+    {
+      "japanese": "妹にケーキをあげました。",
+      "english": "I gave a cake to my sister."
+    },
+    {
+      "japanese": "父に電話をかけました。",
+      "english": "I called my father."
+    },
+    {
+      "japanese": "母に手紙をもらいました。",
+      "english": "I received a letter from my mother."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜に（indirect object） (ni (indirect object))
+Level: JLPT N5
+Meaning: to (the person who receives or is the target of an action)
+============================================================
+This pattern uses に to indicate the recipient of an action — the person who receives or is the target of what's being done. Unlike the direct object (which is marked by the verb's direct target), this に shows who benefits or receives the action's outcome.
+
+This usage of に is distinct from other common meanings of に in Japanese, such as indicating destination (e.g., 町に), time (e.g., 10時に), or the object of a verb (e.g., 本を読む). Here, it exclusively marks the indirect object — the person who receives something from the action.
+
+Learners typically encounter this pattern early in Japanese lessons when studying basic verbs like あげる (to give), 貸す (to lend), 教える (to teach), or もらう (to receive). These verbs often pair with に to show who receives or gives the object.
+
+A key caveat is that this に is **not** used for the direct object. For example, in 本を読む (read a book), 本 is the direct object, not marked with に. Another common mistake is confusing this with verbs like 会う (to meet), where に shows the person you meet with.
+
+Examples:
+  1. 友達にメッセージを送りました。
+     I sent a message to my friend.
+  2. 妹にケーキをあげました。
+     I gave a cake to my sister.
+  3. 父に電話をかけました。
+     I called my father.
+  4. 母に手紙をもらいました。
+     I received a letter from my mother.
+============================================================
+✓ Approved
+
+{
+  "explanation": [
+    "This pattern expresses how many times an action occurs within a specific time period. It follows the structure [time period noun] + に + [count noun phrase], such as 月に一回 (once a month). The nuance emphasizes regular frequency rather than precise timing.",
+    "The database indicates no other known meanings for this pattern at the N5 level, so it is exclusively used for frequency expressions. This distinguishes it from other grammatical uses of に (e.g., direction or location), helping learners avoid confusion.",
+    "Learners typically encounter this pattern when studying daily habits, routines, or recurring events — for example, describing how often someone exercises, eats, or travels.",
+    "Common mistakes include reversing the order (e.g., 二回に月 instead of 月に二回), using verb forms for the count phrase, or selecting the wrong time period noun (e.g., 月 instead of 週)."
+  ],
+  "examples": [
+    "月に一回、公園で散歩します。",
+    "日に二回、コーヒーを飲みます。",
+    "年に一度、旅行します。",
+    "週に二回、読書します。"
+  ]
+}
+
+============================================================
+Pattern: 〜に（frequency） (ni (frequency))
+Level: JLPT N5
+Meaning: per; in (how many times within a period)
+============================================================
+[
+  'This pattern expresses how many times an action occurs within a specific time period. It follows the structure [time period noun] + に + [count noun phrase], such as 月に一回 (once a month). The nuance emphasizes regular frequency rather than precise timing.',
+  'The database indicates no other known meanings for this pattern at the N5 level, so it is exclusively used for frequency expressions. This distinguishes it from other grammatical uses of に (e.g., direction or location), helping learners avoid confusion.',
+  'Learners typically encounter this pattern when studying daily habits, routines, or recurring events — for example, describing how often someone exercises, eats, or travels.',
+  'Common mistakes include reversing the order (e.g., 二回に月 instead of 月に二回), using verb forms for the count phrase, or selecting the wrong time period noun (e.g., 月 instead of 週).'
+]
+
+Examples:
+  1. undefined
+     undefined
+  2. undefined
+     undefined
+  3. undefined
+     undefined
+  4. undefined
+     undefined
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜へ pattern is a directional particle that indicates movement toward a specific location. It is written as へ but pronounced 'e' (not 'he' or 'o'). Unlike the destination particle に, へ emphasizes the direction of motion rather than the endpoint itself. For example, in '学校へ行く' (to go to school), へ shows the action of moving toward school, not just the place.\n\nThis pattern is most commonly used interchangeably with に for physical destinations in basic Japanese, but the nuance shifts toward movement when へ is chosen. While に focuses on the destination (e.g., 'Tokyoに住む' = 'to live in Tokyo'), へ highlights the action of going toward a place (e.g., 'Tokyoへ行く' = 'to go to Tokyo').\n\nLearners typically encounter 〜へ in early lessons (around N5 level) when they start forming sentences about movement between locations, such as going to school, home, or places like parks or friends' houses. It becomes essential for expressing directional travel in simple daily conversations.\n\nA key caveat is that へ cannot be used for time expressions or abstract concepts. For instance, saying '明日、公園へ' (tomorrow to park) is incorrect because へ requires a physical location, not time. Also, learners often confuse へ with に, leading to errors like '学校に行きます' instead of '学校へ行きます'—the former implies 'to school' as a destination, while the latter emphasizes the movement toward it.",
+  "examples": [
+    {
+      "japanese": "朝、学校へ行きます。",
+      "english": "I go to school in the morning."
+    },
+    {
+      "japanese": "夕方、家へ帰ります。",
+      "english": "I go home in the evening."
+    },
+    {
+      "japanese": "明日、友達の家へ遊びます。",
+      "english": "I will go play at my friend's house tomorrow."
+    },
+    {
+      "japanese": "週末、公園へ行く。",
+      "english": "I go to the park on weekends."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜へ (e)
+Level: JLPT N5
+Meaning: to; toward (the direction of movement)
+============================================================
+The 〜へ pattern is a directional particle that indicates movement toward a specific location. It is written as へ but pronounced 'e' (not 'he' or 'o'). Unlike the destination particle に, へ emphasizes the direction of motion rather than the endpoint itself. For example, in '学校へ行く' (to go to school), へ shows the action of moving toward school, not just the place.
+
+This pattern is most commonly used interchangeably with に for physical destinations in basic Japanese, but the nuance shifts toward movement when へ is chosen. While に focuses on the destination (e.g., 'Tokyoに住む' = 'to live in Tokyo'), へ highlights the action of going toward a place (e.g., 'Tokyoへ行く' = 'to go to Tokyo').
+
+Learners typically encounter 〜へ in early lessons (around N5 level) when they start forming sentences about movement between locations, such as going to school, home, or places like parks or friends' houses. It becomes essential for expressing directional travel in simple daily conversations.
+
+A key caveat is that へ cannot be used for time expressions or abstract concepts. For instance, saying '明日、公園へ' (tomorrow to park) is incorrect because へ requires a physical location, not time. Also, learners often confuse へ with に, leading to errors like '学校に行きます' instead of '学校へ行きます'—the former implies 'to school' as a destination, while the latter emphasizes the movement toward it.
+
+Examples:
+  1. 朝、学校へ行きます。
+     I go to school in the morning.
+  2. 夕方、家へ帰ります。
+     I go home in the evening.
+  3. 明日、友達の家へ遊びます。
+     I will go play at my friend's house tomorrow.
+  4. 週末、公園へ行く。
+     I go to the park on weekends.
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜で pattern marks the specific location where an action occurs during its execution, distinguishing it from static locations or destinations. Unlike に (which indicates a final position or state), で emphasizes the active space where the action unfolds. For example, \"教室で勉強します\" means \"I study in the classroom\" — the verb \"勉強します\" (study) happens *in* that place, not just that the classroom exists there.\n\nThis pattern is most frequently contrasted with に, which denotes endpoints or states. Learners often confuse them when describing movement or location: \"学校に通う\" (go to school) uses に for destination, while \"学校で勉強する\" (study at school) uses で for the action's active location. The key difference lies in whether the action is *completed* (に) or *happening* (で) in that space.\n\nBeginners typically first encounter で in early lessons involving daily routines, such as eating, sleeping, or playing. This pattern becomes essential for simple sentences like \"I eat lunch at home\" or \"I play at the park,\" helping learners describe where activities occur naturally.\n\nA common mistake is using で where に is intended, such as saying \"公園で寝ます\" (I sleep at the park) when the intended meaning might be \"I am in the park\" (公園にいます). Additionally, learners may forget to use で when the action is implied, but for N5, we focus on clear で usage to avoid confusion with static locations.",
+  "examples": [
+    {
+      "japanese": "公園で遊びます。",
+      "english": "I play at the park."
+    },
+    {
+      "japanese": "家で昼ご飯を食べます。",
+      "english": "I eat lunch at home."
+    },
+    {
+      "japanese": "市場で魚を買います。",
+      "english": "I buy fish at the market."
+    },
+    {
+      "japanese": "駅の前で友達を待ちます。",
+      "english": "I wait for my friend in front of the station."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜で（place of action） (de (place))
+Level: JLPT N5
+Meaning: at; in (the place where an action happens)
+============================================================
+The 〜で pattern marks the specific location where an action occurs during its execution, distinguishing it from static locations or destinations. Unlike に (which indicates a final position or state), で emphasizes the active space where the action unfolds. For example, "教室で勉強します" means "I study in the classroom" — the verb "勉強します" (study) happens *in* that place, not just that the classroom exists there.
+
+This pattern is most frequently contrasted with に, which denotes endpoints or states. Learners often confuse them when describing movement or location: "学校に通う" (go to school) uses に for destination, while "学校で勉強する" (study at school) uses で for the action's active location. The key difference lies in whether the action is *completed* (に) or *happening* (で) in that space.
+
+Beginners typically first encounter で in early lessons involving daily routines, such as eating, sleeping, or playing. This pattern becomes essential for simple sentences like "I eat lunch at home" or "I play at the park," helping learners describe where activities occur naturally.
+
+A common mistake is using で where に is intended, such as saying "公園で寝ます" (I sleep at the park) when the intended meaning might be "I am in the park" (公園にいます). Additionally, learners may forget to use で when the action is implied, but for N5, we focus on clear で usage to avoid confusion with static locations.
+
+Examples:
+  1. 公園で遊びます。
+     I play at the park.
+  2. 家で昼ご飯を食べます。
+     I eat lunch at home.
+  3. 市場で魚を買います。
+     I buy fish at the market.
+  4. 駅の前で友達を待ちます。
+     I wait for my friend in front of the station.
+============================================================
+✓ Approved
+
+   progress: 10/81 | passed=10 failed=0
+{
+  "explanation": "This pattern indicates the method, tool, or language used in an action. For example, it shows how something is done (like 'by train' or 'with chopsticks') rather than a physical location. It is distinct from other particles such as に (for destinations) or で (for locations).\n\nThe で pattern here specifies the means of action, not the place where it occurs. Unlike に (e.g., 町に住む = live in the town), this pattern connects the action to the tool or language involved (e.g., 本で勉強 = study with a book). It is not used for physical locations like 'in the room' (部屋で), which is a different usage of で.\n\nBeginners typically encounter this pattern when learning daily routines involving tools or languages. Common contexts include eating with utensils (e.g., お箸でご飯を食べる), studying (e.g., 本で勉強する), or using specific languages (e.g., 日本語で話す).\n\nA critical caveat is that this pattern does not express 'on foot'—learners should use 歩いて instead. Also, avoid confusing it with で as a location particle (e.g., お風呂で = in the bath), which describes where an action happens, not how it's done.",
+  "examples": [
+    {
+      "japanese": "本で勉強します",
+      "english": "I study with a book"
+    },
+    {
+      "japanese": "電車で学校へ行きます",
+      "english": "I go to school by train"
+    },
+    {
+      "japanese": "日本語で話します",
+      "english": "I speak in Japanese"
+    },
+    {
+      "japanese": "お茶で休む",
+      "english": "I rest with tea"
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜で（means） (de (means))
+Level: JLPT N5
+Meaning: by; with; in (means, tool, method or language)
+============================================================
+This pattern indicates the method, tool, or language used in an action. For example, it shows how something is done (like 'by train' or 'with chopsticks') rather than a physical location. It is distinct from other particles such as に (for destinations) or で (for locations).
+
+The で pattern here specifies the means of action, not the place where it occurs. Unlike に (e.g., 町に住む = live in the town), this pattern connects the action to the tool or language involved (e.g., 本で勉強 = study with a book). It is not used for physical locations like 'in the room' (部屋で), which is a different usage of で.
+
+Beginners typically encounter this pattern when learning daily routines involving tools or languages. Common contexts include eating with utensils (e.g., お箸でご飯を食べる), studying (e.g., 本で勉強する), or using specific languages (e.g., 日本語で話す).
+
+A critical caveat is that this pattern does not express 'on foot'—learners should use 歩いて instead. Also, avoid confusing it with で as a location particle (e.g., お風呂で = in the bath), which describes where an action happens, not how it's done.
+
+Examples:
+  1. 本で勉強します
+     I study with a book
+  2. 電車で学校へ行きます
+     I go to school by train
+  3. 日本語で話します
+     I speak in Japanese
+  4. お茶で休む
+     I rest with tea
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜と pattern functions to list multiple nouns in a complete, exhaustive set where every item is explicitly mentioned. This pattern connects nouns without implying partial lists (where や would be used) and strictly requires only nouns—never verbs, adjectives, or other parts of speech. For example, when stating exactly what exists or belongs to someone, you use と between each noun to create a clear, finished list of items.\n\nUnlike other uses of と (e.g., as a verb particle in ～する or in compound verbs), this pattern exclusively joins nouns and has no relation to verb or adjective structures. It is distinct from と used in phrases like 'to do something' (e.g., ～する), where と acts as a different grammatical marker. Crucially, this pattern only works with nouns and never with verbs or adjectives.\n\nBeginners typically first encounter this pattern when learning basic lists of objects or people, such as in sentences about household items, daily routines, or family members. For instance, when describing what’s in a bag or who is present in a room, learners naturally use と to connect specific nouns without needing additional markers.\n\nA key mistake learners make is using と with verbs or adjectives (e.g., 'I eat tea and coffee' would be incorrect as 'I eat tea and coffee' uses と incorrectly here). Also, remember that と requires a complete list of items—using it for partial lists (e.g., 'tea and coffee and maybe something else') is wrong; for partial lists, use や instead.",
+  "examples": [
+    {
+      "japanese": "お茶とコーヒーがあります。",
+      "english": "There is tea and coffee."
+    },
+    {
+      "japanese": "お父さんとお母さんがいます。",
+      "english": "My parents are here."
+    },
+    {
+      "japanese": "みかんとぶどうを買った。",
+      "english": "I bought mandarin oranges and grapes."
+    },
+    {
+      "japanese": "かばんとペンを忘れました。",
+      "english": "I forgot my bag and pen."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜と（and） (to (and))
+Level: JLPT N5
+Meaning: and (joining nouns in a complete list)
+============================================================
+The 〜と pattern functions to list multiple nouns in a complete, exhaustive set where every item is explicitly mentioned. This pattern connects nouns without implying partial lists (where や would be used) and strictly requires only nouns—never verbs, adjectives, or other parts of speech. For example, when stating exactly what exists or belongs to someone, you use と between each noun to create a clear, finished list of items.
+
+Unlike other uses of と (e.g., as a verb particle in ～する or in compound verbs), this pattern exclusively joins nouns and has no relation to verb or adjective structures. It is distinct from と used in phrases like 'to do something' (e.g., ～する), where と acts as a different grammatical marker. Crucially, this pattern only works with nouns and never with verbs or adjectives.
+
+Beginners typically first encounter this pattern when learning basic lists of objects or people, such as in sentences about household items, daily routines, or family members. For instance, when describing what’s in a bag or who is present in a room, learners naturally use と to connect specific nouns without needing additional markers.
+
+A key mistake learners make is using と with verbs or adjectives (e.g., 'I eat tea and coffee' would be incorrect as 'I eat tea and coffee' uses と incorrectly here). Also, remember that と requires a complete list of items—using it for partial lists (e.g., 'tea and coffee and maybe something else') is wrong; for partial lists, use や instead.
+
+Examples:
+  1. お茶とコーヒーがあります。
+     There is tea and coffee.
+  2. お父さんとお母さんがいます。
+     My parents are here.
+  3. みかんとぶどうを買った。
+     I bought mandarin oranges and grapes.
+  4. かばんとペンを忘れました。
+     I forgot my bag and pen.
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜と pattern expresses accompaniment in actions, showing who shares the activity with the speaker. It specifically denotes a person (not objects or places) involved in the action, such as 'watching a movie with a friend' rather than 'watching a movie at a theater'. This particle creates a direct connection between the speaker and another person participating in the same activity.\n\nUnlike the と particle used for objects (e.g., 本と 'book and'), this pattern exclusively refers to a person. It frequently pairs with いっしょに to emphasize joint participation, as in 'study together with a friend', but the と itself alone already implies the partner without needing いっしょに.\n\nLearners typically encounter this pattern when describing simple interactions with others in daily routines, such as weekend plans, meals, or school activities. It appears naturally in conversations about shared experiences without complex contexts.\n\nA critical mistake is using に instead of と for partners (e.g., 'met my friend' uses に, but 'went shopping with my friend' requires と). Also, 〜と never indicates objects or locations, so it should not be confused with particles like で (at) or と (and) for items.",
+  "examples": [
+    {
+      "japanese": "昨日、友達と公園で遊んだ",
+      "english": "Played in the park with a friend yesterday."
+    },
+    {
+      "japanese": "朝、母と朝食を食べました",
+      "english": "Had breakfast with my mother this morning."
+    },
+    {
+      "japanese": "学校で友達と勉強しました",
+      "english": "Studied with a friend at school."
+    },
+    {
+      "japanese": "昼休み、妹とおやつを買いました",
+      "english": "Bought snacks with my sister during lunch break."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜と（with） (to (with))
+Level: JLPT N5
+Meaning: with; together with (a partner in an action)
+============================================================
+The 〜と pattern expresses accompaniment in actions, showing who shares the activity with the speaker. It specifically denotes a person (not objects or places) involved in the action, such as 'watching a movie with a friend' rather than 'watching a movie at a theater'. This particle creates a direct connection between the speaker and another person participating in the same activity.
+
+Unlike the と particle used for objects (e.g., 本と 'book and'), this pattern exclusively refers to a person. It frequently pairs with いっしょに to emphasize joint participation, as in 'study together with a friend', but the と itself alone already implies the partner without needing いっしょに.
+
+Learners typically encounter this pattern when describing simple interactions with others in daily routines, such as weekend plans, meals, or school activities. It appears naturally in conversations about shared experiences without complex contexts.
+
+A critical mistake is using に instead of と for partners (e.g., 'met my friend' uses に, but 'went shopping with my friend' requires と). Also, 〜と never indicates objects or locations, so it should not be confused with particles like で (at) or と (and) for items.
+
+Examples:
+  1. 昨日、友達と公園で遊んだ
+     Played in the park with a friend yesterday.
+  2. 朝、母と朝食を食べました
+     Had breakfast with my mother this morning.
+  3. 学校で友達と勉強しました
+     Studied with a friend at school.
+  4. 昼休み、妹とおやつを買いました
+     Bought snacks with my sister during lunch break.
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜や pattern functions to list multiple items while explicitly signaling that the list is not exhaustive. It implies \"and so on\" or \"and other similar items,\" allowing speakers to mention only a few examples without listing everything. For instance, saying \"books and magazines\" with 〜や suggests there are additional items beyond those two that fit the category.\n\nUnlike other conjunctions like 〜と (which implies a precise, complete list) or 〜か (which indicates alternatives), 〜や specifically conveys that the speaker is intentionally omitting further examples. This distinction is crucial for beginners to avoid misunderstanding the scope of the list.\n\nBeginners typically encounter this pattern in everyday contexts such as shopping lists, describing objects in their environment, or listing natural elements. For example, when listing items found at home or things purchased at a market, 〜や helps speakers efficiently express partial lists without overcomplicating the sentence.\n\nA common mistake is assuming 〜や requires a trailing など (e.g., \"books, magazines, etc.\") to complete the list. In reality, など is optional and used for emphasis, but the pattern itself works without it. Learners should also avoid using 〜や for exclusive lists (e.g., \"only books and magazines\") since it inherently implies more items exist.",
+  "examples": [
+    {
+      "japanese": "野菜や果物を市場で買いました。",
+      "english": "I bought vegetables and fruits at the market."
+    },
+    {
+      "japanese": "本やペンを机の上に置きました。",
+      "english": "I placed books and pens on the desk."
+    },
+    {
+      "japanese": "川に木や石があります。",
+      "english": "There are trees and stones in the river."
+    },
+    {
+      "japanese": "机の上に食べ物や飲み物があります。",
+      "english": "There are food and drinks on the desk."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜や (ya)
+Level: JLPT N5
+Meaning: and (giving some examples out of more); ... and so on
+============================================================
+The 〜や pattern functions to list multiple items while explicitly signaling that the list is not exhaustive. It implies "and so on" or "and other similar items," allowing speakers to mention only a few examples without listing everything. For instance, saying "books and magazines" with 〜や suggests there are additional items beyond those two that fit the category.
+
+Unlike other conjunctions like 〜と (which implies a precise, complete list) or 〜か (which indicates alternatives), 〜や specifically conveys that the speaker is intentionally omitting further examples. This distinction is crucial for beginners to avoid misunderstanding the scope of the list.
+
+Beginners typically encounter this pattern in everyday contexts such as shopping lists, describing objects in their environment, or listing natural elements. For example, when listing items found at home or things purchased at a market, 〜や helps speakers efficiently express partial lists without overcomplicating the sentence.
+
+A common mistake is assuming 〜や requires a trailing など (e.g., "books, magazines, etc.") to complete the list. In reality, など is optional and used for emphasis, but the pattern itself works without it. Learners should also avoid using 〜や for exclusive lists (e.g., "only books and magazines") since it inherently implies more items exist.
+
+Examples:
+  1. 野菜や果物を市場で買いました。
+     I bought vegetables and fruits at the market.
+  2. 本やペンを机の上に置きました。
+     I placed books and pens on the desk.
+  3. 川に木や石があります。
+     There are trees and stones in the river.
+  4. 机の上に食べ物や飲み物があります。
+     There are food and drinks on the desk.
+============================================================
+✓ Approved
+
+The 〜か (or) pattern expresses an exclusive choice between two nouns, meaning only one option will be selected. It is not used for inclusive choices (both options) or for listing multiple items. For example, "I prefer coffee or tea" (コーヒーか紅茶が好きです) shows a clear binary decision where the speaker selects one of the two options.
+
+This pattern differs from other conjunctions like と, which lists items without implying selection. While と connects multiple items (e.g., "coffee and tea"), か specifies that only one option is chosen. At N5, learners should focus on this exclusive meaning to avoid confusion with other uses of か.
+
+Beginners typically encounter this pattern in basic contexts such as food preferences ("I like bread or onigiri"), daily routines ("I study on Wednesday or Thursday"), or simple choices like transportation ("I go by bus or train"). These scenarios help learners practice selecting one option from two alternatives in everyday conversations.
+
+A critical caveat is that か connects only two nouns, not verbs or adjectives. Common mistakes include using と instead of か (e.g., "coffee and tea" implies both are chosen) or adding incorrect particles. For instance, saying "coffee or tea" (コーヒーか紅茶) means only one option, whereas "coffee and tea" (コーヒーと紅茶) implies both are included.
+Trying 〜か（or） again due to No JSON object found in response
+{
+  "explanation": "This pattern (Noun + か + Noun) expresses a choice between exactly two nouns, where only one option is selected. It is not used for listing multiple items or implying a preference. For instance, it clearly distinguishes between two alternatives without any conjunction.",
+  "relation_to_other_patterns": "Unlike the と (and) pattern for multiple items (e.g., \"apple and banana\") or や (or) for informal lists (e.g., \"apples, bananas, or oranges\"), this pattern is strictly reserved for binary choices. Using it with three or more items would be grammatically incorrect.",
+  "when_encountered": "Learners typically encounter this pattern in everyday contexts like selecting food, days of the week, or transportation methods. For example, when deciding between two options in simple conversations.",
+  "caveats": "A critical caveat is that this pattern only works for two items—using it with three or more options (e.g., \"apples, bananas, and oranges\") creates confusion. Additionally, learners often mistakenly add particles like が or は before the nouns, but the pattern itself does not require them.",
+  "examples": [
+    {
+      "japanese": "りんごかバナナが好きです。",
+      "english": "I like apples or bananas."
+    },
+    {
+      "japanese": "月曜日か火曜日に勉強します。",
+      "english": "I study on Monday or Tuesday."
+    },
+    {
+      "japanese": "電車か徒歩で学校に行きます。",
+      "english": "I go to school by train or walking."
+    },
+    {
+      "japanese": "読書か映画が好きです。",
+      "english": "I like reading or movies."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜か（or） (ka (or))
+Level: JLPT N5
+Meaning: or (a choice between nouns)
+============================================================
+This pattern (Noun + か + Noun) expresses a choice between exactly two nouns, where only one option is selected. It is not used for listing multiple items or implying a preference. For instance, it clearly distinguishes between two alternatives without any conjunction.
+
+Examples:
+  1. りんごかバナナが好きです。
+     I like apples or bananas.
+  2. 月曜日か火曜日に勉強します。
+     I study on Monday or Tuesday.
+  3. 電車か徒歩で学校に行きます。
+     I go to school by train or walking.
+  4. 読書か映画が好きです。
+     I like reading or movies.
+============================================================
+✓ Approved
+
+   progress: 15/81 | passed=15 failed=0
+{
+  "explanation": "The 〜も pattern functions as a crucial connector for adding emphasis on inclusion or scope. In positive statements, it expresses 'also' or 'too' (e.g., 'I also like cats'), while in negatives it creates the 'neither...nor' construction (e.g., 'I don't eat meat or fish'). This particle replaces topic markers like は, が, or を but must appear directly after the noun it modifies, with no particles between the noun and も. Its core nuance is about expanding the scope of what is included in the statement without introducing new information.",
+  "examples": [
+    {
+      "japanese": "猫も好きです",
+      "english": "I also like cats."
+    },
+    {
+      "japanese": "肉も魚も食べません",
+      "english": "I don't eat meat or fish."
+    },
+    {
+      "japanese": "コーヒーもお茶も飲みません",
+      "english": "I don't drink coffee or tea."
+    },
+    {
+      "japanese": "本もペンも持っています",
+      "english": "I also have a book and pen."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜も (mo)
+Level: JLPT N5
+Meaning: also; too; (with a negative) not ... either; neither ... nor
+============================================================
+The 〜も pattern functions as a crucial connector for adding emphasis on inclusion or scope. In positive statements, it expresses 'also' or 'too' (e.g., 'I also like cats'), while in negatives it creates the 'neither...nor' construction (e.g., 'I don't eat meat or fish'). This particle replaces topic markers like は, が, or を but must appear directly after the noun it modifies, with no particles between the noun and も. Its core nuance is about expanding the scope of what is included in the statement without introducing new information.
+
+Examples:
+  1. 猫も好きです
+     I also like cats.
+  2. 肉も魚も食べません
+     I don't eat meat or fish.
+  3. コーヒーもお茶も飲みません
+     I don't drink coffee or tea.
+  4. 本もペンも持っています
+     I also have a book and pen.
+============================================================
+✓ Approved
+
+This pattern is a cornerstone of Japanese for N5 learners, combining two nouns with の to express either possession or descriptive belonging. For example, in これは私の傘です. (This is my umbrella.), "私" (I) acts as the possessor, and "傘" (umbrella) is the object. Similarly, in 日本の車は速いです. (Japanese cars are fast.), "日本" (Japan) serves as the descriptor for "車" (car). This structure is vital because it allows learners to convey relationships between nouns without needing additional verbs or complex syntax.
+
+Unlike other grammatical uses of の (such as in nominalizations like 本の内容), this pattern is specifically designed for possessive and descriptive contexts at the N5 level. By focusing on this limited application, learners can avoid confusion with more advanced constructions that involve の in different roles. This targeted approach ensures beginners build a solid foundation before moving on to more complex structures.
+
+Beginners often encounter this pattern in simple, everyday sentences. For instance, they might practice saying これは彼女の本です. (This is her book.) or お父さんの家は大きいです. (My father's house is big.) These examples help learners internalize how the first noun modifies the second noun through the の particle.
+
+A key pitfall to avoid is using the particle が instead of の for possession. For example, saying 伞が私 (umbrella is me) rather than 私の傘 (my umbrella). Additionally, learners must remember that the order of the nouns matters—always placing the possessor or descriptor before the object. By practicing with clear examples and focusing on the structure, learners can effectively use this pattern to communicate basic ideas in Japanese.
+Trying 〜の（possessive） again due to No JSON object found in response
+{
+  "explanation": "The possessive 〜の pattern in Japanese expresses ownership between two nouns, where the first noun functions as the possessor and the second as the possessed item. For instance, 私のりんご means 'my apple,' indicating that the apple belongs to the speaker. This structure is fundamental for describing possession at the N5 level and avoids complex grammatical constructions.\n\nUnlike other uses of の (such as in descriptive phrases like 遠い山の, which means 'mountain far away'), this pattern is exclusively for possession in beginner-level Japanese. At N5, learners only encounter this form when constructing straightforward sentences about ownership, making it one of the first grammatical structures to master.\n\nBeginners typically first encounter this pattern in early lessons, such as when learning to say 'This is my book' (これは私の本です). The simplicity of this structure helps learners gradually build sentences involving ownership without needing advanced particles or verb forms.\n\nA common mistake for learners is using の without a clear possessor, which creates an incomplete phrase (e.g., りんごの is incorrect on its own). Another frequent error is confusing this with the relative clause marker が, which changes the meaning entirely. For example, あの猫が means 'that cat' (as a subject), not 'my cat'.",
+  "examples": [
+    {
+      "japanese": "これは私のりんごです。",
+      "english": "This is my apple."
+    },
+    {
+      "japanese": "その本は私の本です。",
+      "english": "That book is my book."
+    },
+    {
+      "japanese": "あの猫は私の猫です。",
+      "english": "That cat is my cat."
+    },
+    {
+      "japanese": "その家は私の家です。",
+      "english": "That house is my house."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜の（possessive） (no)
+Level: JLPT N5
+Meaning: 's; of (possession, belonging or description)
+============================================================
+The possessive 〜の pattern in Japanese expresses ownership between two nouns, where the first noun functions as the possessor and the second as the possessed item. For instance, 私のりんご means 'my apple,' indicating that the apple belongs to the speaker. This structure is fundamental for describing possession at the N5 level and avoids complex grammatical constructions.
+
+Unlike other uses of の (such as in descriptive phrases like 遠い山の, which means 'mountain far away'), this pattern is exclusively for possession in beginner-level Japanese. At N5, learners only encounter this form when constructing straightforward sentences about ownership, making it one of the first grammatical structures to master.
+
+Beginners typically first encounter this pattern in early lessons, such as when learning to say 'This is my book' (これは私の本です). The simplicity of this structure helps learners gradually build sentences involving ownership without needing advanced particles or verb forms.
+
+A common mistake for learners is using の without a clear possessor, which creates an incomplete phrase (e.g., りんごの is incorrect on its own). Another frequent error is confusing this with the relative clause marker が, which changes the meaning entirely. For example, あの猫が means 'that cat' (as a subject), not 'my cat'.
+
+Examples:
+  1. これは私のりんごです。
+     This is my apple.
+  2. その本は私の本です。
+     That book is my book.
+  3. あの猫は私の猫です。
+     That cat is my cat.
+  4. その家は私の家です。
+     That house is my house.
+============================================================
+✓ Approved
+
+{
+  "explanation": [
+    {
+      "id": "1",
+      "paragraph": "The 〜から pattern indicates the starting point in time or place for an action, event, or duration. For example, it specifies when something begins (e.g., \"from 9 o'clock\") or where a movement originates (e.g., \"from home\")."
+    },
+    {
+      "id": "2",
+      "paragraph": "This pattern has no other meanings in the database, so it does not overlap with particles like に (for destination) or で (for location). It is distinct from the \"because\" usage of から (which is a different grammatical function)."
+    },
+    {
+      "id": "3",
+      "paragraph": "Beginners typically encounter this pattern in time-related contexts (e.g., schedules) or simple place-based movements (e.g., \"from home to school\")."
+    },
+    {
+      "id": "4",
+      "paragraph": "Learners often confuse it with the origin meaning (e.g., \"I'm from Brazil\"), but this pattern here specifically denotes a starting point (time or place), not a place of origin. Additionally, it commonly pairs with まで to form time or place ranges."
+    }
+  ],
+  "examples": [
+    {
+      "id": "1",
+      "example": "7時から8時まで勉強します",
+      "translation": "I study from 7 o'clock to 8 o'clock."
+    },
+    {
+      "id": "2",
+      "example": "朝から公園で遊ぶ",
+      "translation": "I play in the park from morning."
+    },
+    {
+      "id": "3",
+      "example": "家から学校へ行く",
+      "translation": "I go from home to school."
+    },
+    {
+      "id": "4",
+      "example": "電車から降りて歩く",
+      "translation": "I get off the train and walk."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜から（from） (kara (from))
+Level: JLPT N5
+Meaning: from (a starting point in time or place)
+============================================================
+[
+  {
+    id: '1',
+    paragraph: `The 〜から pattern indicates the starting point in time or place for an action, event, or duration. For example, it specifies when something begins (e.g., "from 9 o'clock") or where a movement originates (e.g., "from home").`
+  },
+  {
+    id: '2',
+    paragraph: 'This pattern has no other meanings in the database, so it does not overlap with particles like に (for destination) or で (for location). It is distinct from the "because" usage of から (which is a different grammatical function).'
+  },
+  {
+    id: '3',
+    paragraph: 'Beginners typically encounter this pattern in time-related contexts (e.g., schedules) or simple place-based movements (e.g., "from home to school").'
+  },
+  {
+    id: '4',
+    paragraph: `Learners often confuse it with the origin meaning (e.g., "I'm from Brazil"), but this pattern here specifically denotes a starting point (time or place), not a place of origin. Additionally, it commonly pairs with まで to form time or place ranges.`
+  }
+]
+
+Examples:
+  1. undefined
+     undefined
+  2. undefined
+     undefined
+  3. undefined
+     undefined
+  4. undefined
+     undefined
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜まで pattern functions to indicate the endpoint of a duration or spatial extent in Japanese. It specifies \"up to\" or \"until\" a particular point in time or place, showing where or when something stops continuing. For instance, in time contexts, it marks the latest moment a process can extend (e.g., \"study until 10 PM\"), while in space contexts, it denotes how far an action reaches (e.g., \"walk as far as the station\").\n\nThis pattern is distinct from までに, which expresses a deadline (\"by\" a certain time). While 〜まで focuses on the endpoint itself (e.g., \"until 5 PM\"), 〜までに emphasizes completion before a specific time (e.g., \"by 5 PM\"). At N5, learners should prioritize understanding 〜まで as the simpler \"until\" construction before progressing to までに for future deadlines.\n\nBeginners often encounter 〜まで in everyday situations like scheduling, instructions, or natural phenomena. For example, a class might say \"We'll discuss until 3 PM,\" or someone might mention \"Walk as far as the park.\" These contexts help learners grasp how the pattern signals the natural end of an activity or location without requiring complex time references.\n\nA critical caveat for N5 learners is avoiding confusion with other time expressions. The pattern 〜まで does not imply future time (e.g., \"I will wait until 12 o'clock\" uses まで but not に). Also, the noun following まで must be a clear endpoint—e.g., \"10 minutes\" works, but \"soon\" would not. Mistaking まで for に (e.g., \"12時\" vs \"12時まで\") is a common error that can lead to misunderstandings about when actions stop.",
+  "examples": [
+    {
+      "japanese": "12時まで待っています",
+      "english": "I wait until 12 o'clock."
+    },
+    {
+      "japanese": "公園まで歩いてきます",
+      "english": "I walk as far as the park."
+    },
+    {
+      "japanese": "夕方まで勉強します",
+      "english": "I study until evening."
+    },
+    {
+      "japanese": "10分まで話します",
+      "english": "I talk until 10 minutes."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜まで（until） (made)
+Level: JLPT N5
+Meaning: until; up to; as far as
+============================================================
+The 〜まで pattern functions to indicate the endpoint of a duration or spatial extent in Japanese. It specifies "up to" or "until" a particular point in time or place, showing where or when something stops continuing. For instance, in time contexts, it marks the latest moment a process can extend (e.g., "study until 10 PM"), while in space contexts, it denotes how far an action reaches (e.g., "walk as far as the station").
+
+This pattern is distinct from までに, which expresses a deadline ("by" a certain time). While 〜まで focuses on the endpoint itself (e.g., "until 5 PM"), 〜までに emphasizes completion before a specific time (e.g., "by 5 PM"). At N5, learners should prioritize understanding 〜まで as the simpler "until" construction before progressing to までに for future deadlines.
+
+Beginners often encounter 〜まで in everyday situations like scheduling, instructions, or natural phenomena. For example, a class might say "We'll discuss until 3 PM," or someone might mention "Walk as far as the park." These contexts help learners grasp how the pattern signals the natural end of an activity or location without requiring complex time references.
+
+A critical caveat for N5 learners is avoiding confusion with other time expressions. The pattern 〜まで does not imply future time (e.g., "I will wait until 12 o'clock" uses まで but not に). Also, the noun following まで must be a clear endpoint—e.g., "10 minutes" works, but "soon" would not. Mistaking まで for に (e.g., "12時" vs "12時まで") is a common error that can lead to misunderstandings about when actions stop.
+
+Examples:
+  1. 12時まで待っています
+     I wait until 12 o'clock.
+  2. 公園まで歩いてきます
+     I walk as far as the park.
+  3. 夕方まで勉強します
+     I study until evening.
+  4. 10分まで話します
+     I talk until 10 minutes.
+============================================================
+✓ Approved
+
+抱歉，您尚未提供具体问题。请告诉我您的问题，我将用中文为您解答。
+Trying 〜か（question） again due to No JSON object found in response
+{
+  "explanation": "The 〜か question marker transforms a statement into a yes/no question by appending か to the end of the sentence. This pattern is used in polite questions, which are typically written with a period (。) after か. For example, \"これは私の本ですか。\" (Is this my book?) demonstrates this structure.\n\nThis pattern is distinct from other uses of か in Japanese, such as in the particle form (e.g., 何か for \"something\"). In yes/no questions, 〜か serves to convert statements into direct queries without additional modifiers.\n\nNew learners often encounter this pattern at the N5 level when they begin forming questions in polite contexts. It appears frequently in everyday interactions, such as asking about objects or current states.\n\nCommon errors include adding か in informal speech (where it's dropped) or using this pattern with statements that require more than a yes/no answer. For instance, \"犬がいるか\" (Is there a dog?) is grammatically correct in polite writing, but in casual speech, the か is omitted and the question is phrased with rising intonation.",
+  "examples": [
+    {
+      "japanese": "これは私の本ですか。",
+      "english": "Is this my book?"
+    },
+    {
+      "japanese": "雨が降っていますか。",
+      "english": "Is it raining?"
+    },
+    {
+      "japanese": "お腹が空きましたか。",
+      "english": "Are you hungry?"
+    },
+    {
+      "japanese": "犬がいるですか。",
+      "english": "Is there a dog?"
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜か（question） (ka (question))
+Level: JLPT N5
+Meaning: (question marker) turns a sentence into a question
+============================================================
+The 〜か question marker transforms a statement into a yes/no question by appending か to the end of the sentence. This pattern is used in polite questions, which are typically written with a period (。) after か. For example, "これは私の本ですか。" (Is this my book?) demonstrates this structure.
+
+This pattern is distinct from other uses of か in Japanese, such as in the particle form (e.g., 何か for "something"). In yes/no questions, 〜か serves to convert statements into direct queries without additional modifiers.
+
+New learners often encounter this pattern at the N5 level when they begin forming questions in polite contexts. It appears frequently in everyday interactions, such as asking about objects or current states.
+
+Common errors include adding か in informal speech (where it's dropped) or using this pattern with statements that require more than a yes/no answer. For instance, "犬がいるか" (Is there a dog?) is grammatically correct in polite writing, but in casual speech, the か is omitted and the question is phrased with rising intonation.
+
+Examples:
+  1. これは私の本ですか。
+     Is this my book?
+  2. 雨が降っていますか。
+     Is it raining?
+  3. お腹が空きましたか。
+     Are you hungry?
+  4. 犬がいるですか。
+     Is there a dog?
+============================================================
+✓ Approved
+
+   progress: 20/81 | passed=20 failed=0
+{
+  "explanation": "The 〜ね (ne) pattern is a versatile particle used to seek agreement or share a feeling with the listener. When added to the end of a statement, it transforms the sentence into a question that implies \"isn't it?\" or \"right?\" — essentially asking the listener to confirm the speaker's view or to share the same experience. This creates a sense of connection and mutual understanding in conversation.\n\nUnlike the particle ね in other contexts (such as in verb patterns for emphasis), the 〜ね pattern here is specifically used for seeking agreement or sharing a feeling. There are no other common meanings for this pattern at the N5 level, so it's safe to focus on its role in making statements more conversational and communal.\n\nJapanese learners typically encounter 〜ね when they begin listening to informal spoken Japanese. This pattern appears frequently in everyday conversations where someone is sharing a simple observation about their surroundings, feelings, or experiences — such as commenting on the weather, food, or temperature.\n\nA key caveat is that ね must follow a complete statement and cannot be used in the middle of a sentence. Learners often mistakenly use it in contexts where the speaker is not actually seeking agreement but rather making a statement of fact. Additionally, it should not be confused with the particle ね used in other grammatical structures, which has a different purpose.",
+  "examples": [
+    {
+      "japanese": "今日の天気はいいですね。",
+      "english": "Today's weather is good, isn't it?"
+    },
+    {
+      "japanese": "このお菓:  this snack is delicious, isn't it?",
+      "english": "This snack is delicious, isn't it?"
+    },
+    {
+      "japanese": "お風呂は温いですね。",
+      "english": "The bath is warm, isn't it?"
+    },
+    {
+      "japanese": "お茶は温かいですね。",
+      "english": "Tea is warm, isn't it?"
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜ね (ne)
+Level: JLPT N5
+Meaning: isn't it?; right? (seeking agreement or sharing a feeling)
+============================================================
+The 〜ね (ne) pattern is a versatile particle used to seek agreement or share a feeling with the listener. When added to the end of a statement, it transforms the sentence into a question that implies "isn't it?" or "right?" — essentially asking the listener to confirm the speaker's view or to share the same experience. This creates a sense of connection and mutual understanding in conversation.
+
+Unlike the particle ね in other contexts (such as in verb patterns for emphasis), the 〜ね pattern here is specifically used for seeking agreement or sharing a feeling. There are no other common meanings for this pattern at the N5 level, so it's safe to focus on its role in making statements more conversational and communal.
+
+Japanese learners typically encounter 〜ね when they begin listening to informal spoken Japanese. This pattern appears frequently in everyday conversations where someone is sharing a simple observation about their surroundings, feelings, or experiences — such as commenting on the weather, food, or temperature.
+
+A key caveat is that ね must follow a complete statement and cannot be used in the middle of a sentence. Learners often mistakenly use it in contexts where the speaker is not actually seeking agreement but rather making a statement of fact. Additionally, it should not be confused with the particle ね used in other grammatical structures, which has a different purpose.
+
+Examples:
+  1. 今日の天気はいいですね。
+     Today's weather is good, isn't it?
+  2. このお菓:  this snack is delicious, isn't it?
+     This snack is delicious, isn't it?
+  3. お風呂は温いですね。
+     The bath is warm, isn't it?
+  4. お茶は温かいですね。
+     Tea is warm, isn't it?
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜よ (yo) pattern functions as a conversational marker that introduces new information or adds emphasis to what the speaker is telling the listener. It’s not a verb but a particle that transforms a sentence into something like 'you know' or 'I tell you'—helping the listener understand that this detail is unexpected or important. For example, when saying something the listener might not have previously considered, 〜よ signals that this information is being shared with them directly, rather than assumed. This pattern is crucial for natural Japanese conversation because it creates a sense of shared understanding without formal politeness markers.",
+  "examples": [
+    {
+      "japanese": "この問題は簡単ですよ",
+      "english": "This problem is easy, you know."
+    },
+    {
+      "japanese": "私の友達は山に住んでいますよ",
+      "english": "My friend lives in the mountains, you know."
+    },
+    {
+      "japanese": "昨日は寒かったですよ",
+      "english": "Yesterday was cold, you know."
+    },
+    {
+      "japanese": "このスイーツは甘いですよ",
+      "english": "This dessert is sweet, you know."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜よ (yo)
+Level: JLPT N5
+Meaning: you know; I tell you (giving new information or emphasis)
+============================================================
+The 〜よ (yo) pattern functions as a conversational marker that introduces new information or adds emphasis to what the speaker is telling the listener. It’s not a verb but a particle that transforms a sentence into something like 'you know' or 'I tell you'—helping the listener understand that this detail is unexpected or important. For example, when saying something the listener might not have previously considered, 〜よ signals that this information is being shared with them directly, rather than assumed. This pattern is crucial for natural Japanese conversation because it creates a sense of shared understanding without formal politeness markers.
+
+Examples:
+  1. この問題は簡単ですよ
+     This problem is easy, you know.
+  2. 私の友達は山に住んでいますよ
+     My friend lives in the mountains, you know.
+  3. 昨日は寒かったですよ
+     Yesterday was cold, you know.
+  4. このスイーツは甘いですよ
+     This dessert is sweet, you know.
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜より pattern establishes a comparative reference point, where the noun immediately preceding より acts as the standard against which a comparison is made. For instance, in the sentence \"It's colder than today,\" \"today\" serves as the reference point for determining the temperature.\n\nAt the N5 level, this pattern has no other common meanings. It is distinct from other particles such as に (for destination) or で (for location), which are used in different grammatical constructions.\n\nLearners typically encounter this pattern early in their Japanese studies, especially when learning basic comparative structures involving temperature, speed, or size.\n\nA common mistake is using the wrong noun after より, such as confusing \"yesterday\" with \"today\" as the reference point. Additionally, Japanese adjectives do not have comparative forms, so the 〜より pattern handles comparisons without requiring additional morphemes.",
+  "examples": [
+    {
+      "japanese": "本より重いです。",
+      "english": "It's heavier than a book."
+    },
+    {
+      "japanese": "人より小さいです。",
+      "english": "It's smaller than a person."
+    },
+    {
+      "japanese": "電車より速いです。",
+      "english": "It's faster than a train."
+    },
+    {
+      "japanese": "朝より寒いです。",
+      "english": "It's colder than in the morning."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜より (yori)
+Level: JLPT N5
+Meaning: than (the standard of comparison)
+============================================================
+The 〜より pattern establishes a comparative reference point, where the noun immediately preceding より acts as the standard against which a comparison is made. For instance, in the sentence "It's colder than today," "today" serves as the reference point for determining the temperature.
+
+At the N5 level, this pattern has no other common meanings. It is distinct from other particles such as に (for destination) or で (for location), which are used in different grammatical constructions.
+
+Learners typically encounter this pattern early in their Japanese studies, especially when learning basic comparative structures involving temperature, speed, or size.
+
+A common mistake is using the wrong noun after より, such as confusing "yesterday" with "today" as the reference point. Additionally, Japanese adjectives do not have comparative forms, so the 〜より pattern handles comparisons without requiring additional morphemes.
+
+Examples:
+  1. 本より重いです。
+     It's heavier than a book.
+  2. 人より小さいです。
+     It's smaller than a person.
+  3. 電車より速いです。
+     It's faster than a train.
+  4. 朝より寒いです。
+     It's colder than in the morning.
+============================================================
+✓ Approved
+
+{
+  "explanation": "This pattern (〜の方が〜より) is used to express that one thing has a greater degree of a quality than another. The structure compares two nouns by saying which side (〜のほう) has more of a particular attribute (〜より) than the other. For example, it answers questions like 'Which is better?' by stating that X is more [adjective] than Y. The key nuance is that it emphasizes the *relative strength* of the quality in one item versus the other, not just a direct comparison of two things. This pattern is particularly useful when contrasting two distinct options where the comparison focuses on a specific quality rather than the items themselves.",
+  "examples": [
+    {
+      "japanese": "おにぎりの方が寿司より好きです。",
+      "english": "I like onigiri more than sushi."
+    },
+    {
+      "japanese": "春の方が秋より寒いです。",
+      "english": "Spring is colder than autumn."
+    },
+    {
+      "japanese": "図書館の方が勉強より簡単です。",
+      "english": "Library study is easier than studying."
+    },
+    {
+      "japanese": "夜の方が朝より遅いです。",
+      "english": "Night is later than morning."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜の方が〜より (no hou ga ... yori)
+Level: JLPT N5
+Meaning: X is more ... than Y
+============================================================
+This pattern (〜の方が〜より) is used to express that one thing has a greater degree of a quality than another. The structure compares two nouns by saying which side (〜のほう) has more of a particular attribute (〜より) than the other. For example, it answers questions like 'Which is better?' by stating that X is more [adjective] than Y. The key nuance is that it emphasizes the *relative strength* of the quality in one item versus the other, not just a direct comparison of two things. This pattern is particularly useful when contrasting two distinct options where the comparison focuses on a specific quality rather than the items themselves.
+
+Examples:
+  1. おにぎりの方が寿司より好きです。
+     I like onigiri more than sushi.
+  2. 春の方が秋より寒いです。
+     Spring is colder than autumn.
+  3. 図書館の方が勉強より簡単です。
+     Library study is easier than studying.
+  4. 夜の方が朝より遅いです。
+     Night is later than morning.
+============================================================
+✓ Approved
+
+{
+  "explanation": "This pattern is used to ask a direct comparison question between exactly two items, phrased as 'which is more X or Y?' The structure requires two nouns connected by と, followed by どちらが to form the question. It’s crucial to remember this pattern **only works for two choices**—using three or more items would break the grammar. The answer typically uses 〜の方が (e.g., 海の方がいい means 'the sea is better'). The casual form どっち is often used in spoken Japanese, but this pattern uses the formal どちら for written/standard contexts.",
+  "examples": [
+    {
+      "japanese": "りんごとバナナとどちらが好きですか",
+      "english": "Which do you like better, apple or banana?"
+    },
+    {
+      "japanese": "電車と自転車とどちらが早いですか",
+      "english": "Which is faster, the train or bicycle?"
+    },
+    {
+      "japanese": "川と湖とどちらがきれいですか",
+      "english": "Which is more beautiful, the river or lake?"
+    },
+    {
+      "japanese": "勉強と遊びとどちらが楽しいですか",
+      "english": "Which is more fun, studying or play?"
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜と〜とどちらが (to ... to dochira ga)
+Level: JLPT N5
+Meaning: which is more ..., X or Y?
+============================================================
+This pattern is used to ask a direct comparison question between exactly two items, phrased as 'which is more X or Y?' The structure requires two nouns connected by と, followed by どちらが to form the question. It’s crucial to remember this pattern **only works for two choices**—using three or more items would break the grammar. The answer typically uses 〜の方が (e.g., 海の方がいい means 'the sea is better'). The casual form どっち is often used in spoken Japanese, but this pattern uses the formal どちら for written/standard contexts.
+
+Examples:
+  1. りんごとバナナとどちらが好きですか
+     Which do you like better, apple or banana?
+  2. 電車と自転車とどちらが早いですか
+     Which is faster, the train or bicycle?
+  3. 川と湖とどちらがきれいですか
+     Which is more beautiful, the river or lake?
+  4. 勉強と遊びとどちらが楽しいですか
+     Which is more fun, studying or play?
+============================================================
+✓ Approved
+
+   progress: 25/81 | passed=25 failed=0
+{
+  "explanation": "This pattern compares three or more items to identify the single most preferred or characteristic one within that group. It emphasizes a specific ranking among multiple categories, where the structure explicitly states that one item stands out as the top choice relative to others in the context. For instance, it answers questions like 'Which is the most popular?' or 'Which has the strongest feature?' while maintaining a clear focus on the 'most' (一番) within the defined group. The pattern always requires a noun phrase describing the group (e.g., お菓子) followed by the item that holds the top position.",
+  "examples": [
+    {
+      "japanese": "お菓子の中でクッキーが一番好きです",
+      "english": "Among sweets, cookies are the most liked."
+    },
+    {
+      "japanese": "クラスの中で友達が一番明るいです",
+      "english": "In class, my friend is the brightest."
+    },
+    {
+      "japanese": "朝の中で起きる時が一番早いです",
+      "english": "In the morning, the wake-up time is the earliest."
+    },
+    {
+      "japanese": "本の中でノートが一番小さいです",
+      "english": "Among books, notebooks are the smallest."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜の中で〜が一番 (no naka de ... ga ichiban)
+Level: JLPT N5
+Meaning: ... is the most ... among/of
+============================================================
+This pattern compares three or more items to identify the single most preferred or characteristic one within that group. It emphasizes a specific ranking among multiple categories, where the structure explicitly states that one item stands out as the top choice relative to others in the context. For instance, it answers questions like 'Which is the most popular?' or 'Which has the strongest feature?' while maintaining a clear focus on the 'most' (一番) within the defined group. The pattern always requires a noun phrase describing the group (e.g., お菓子) followed by the item that holds the top position.
+
+Examples:
+  1. お菓子の中でクッキーが一番好きです
+     Among sweets, cookies are the most liked.
+  2. クラスの中で友達が一番明るいです
+     In class, my friend is the brightest.
+  3. 朝の中で起きる時が一番早いです
+     In the morning, the wake-up time is the earliest.
+  4. 本の中でノートが一番小さいです
+     Among books, notebooks are the smallest.
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜です pattern functions as the polite present-tense copula in Japanese, directly stating identity or state for nouns and i-adjectives. It’s the simplest way to express 'is' or 'are' in polite speech without requiring additional particles. Crucially, it only attaches to the subject (noun) or the adjective itself—never to verbs or other grammatical elements—making it foundational for basic self-introductions and descriptions. This pattern is distinct from the です form used in verb conjugations (like する → します), which is a different grammatical category entirely.\n\nThis copula relates to other です-forms through tense and negation. The present form です is contrasted with でした (past) and ではありません (negation), but for N5 learners, the key distinction is that です *always* marks the present tense for identity/state, while でした shifts to past context. For example, 'I am a student' (present) versus 'I was a student' (past). Importantly, です does *not* change the meaning of i-adjectives—it simply adds politeness to their base form (e.g., 'cold' → '寒いです' not '寒いでした').\n\nLearners typically encounter 〜です in early lessons when building simple sentences about themselves or their environment. Common contexts include self-introductions ('I am...'), describing objects ('This is...'), and stating basic conditions ('It is...'). Since it’s the most basic copula for present states, it appears in foundational textbooks like Genki Level 1, where students first practice saying 'I am a student' or 'This is a pen' before progressing to more complex verb patterns.\n\nA critical caveat for beginners is that です *only* attaches to the subject or adjective directly—never to verbs or other clauses. Learners often mistakenly use it with verbs (e.g., 'I eat' → 'I eats') or confuse it with the です used in verb conjugations (e.g., します). Also, i-adjectives *must* end in い before adding です (e.g., 'good' → '良いです'), while na-adjectives use です directly (e.g., 'nice' → 'おいしいです'). Avoiding these pitfalls ensures natural, grammatically correct sentences without overcomplicating the structure.",
+  "examples": [
+    {
+      "japanese": "この本は赤いです。",
+      "english": "This book is red."
+    },
+    {
+      "japanese": "私は教師です。",
+      "english": "I am a teacher."
+    },
+    {
+      "japanese": "天気が良いです。",
+      "english": "The weather is good."
+    },
+    {
+      "japanese": "彼は子供です。",
+      "english": "He is a child."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜です (desu)
+Level: JLPT N5
+Meaning: is; am; are (polite copula)
+============================================================
+The 〜です pattern functions as the polite present-tense copula in Japanese, directly stating identity or state for nouns and i-adjectives. It’s the simplest way to express 'is' or 'are' in polite speech without requiring additional particles. Crucially, it only attaches to the subject (noun) or the adjective itself—never to verbs or other grammatical elements—making it foundational for basic self-introductions and descriptions. This pattern is distinct from the です form used in verb conjugations (like する → します), which is a different grammatical category entirely.
+
+This copula relates to other です-forms through tense and negation. The present form です is contrasted with でした (past) and ではありません (negation), but for N5 learners, the key distinction is that です *always* marks the present tense for identity/state, while でした shifts to past context. For example, 'I am a student' (present) versus 'I was a student' (past). Importantly, です does *not* change the meaning of i-adjectives—it simply adds politeness to their base form (e.g., 'cold' → '寒いです' not '寒いでした').
+
+Learners typically encounter 〜です in early lessons when building simple sentences about themselves or their environment. Common contexts include self-introductions ('I am...'), describing objects ('This is...'), and stating basic conditions ('It is...'). Since it’s the most basic copula for present states, it appears in foundational textbooks like Genki Level 1, where students first practice saying 'I am a student' or 'This is a pen' before progressing to more complex verb patterns.
+
+A critical caveat for beginners is that です *only* attaches to the subject or adjective directly—never to verbs or other clauses. Learners often mistakenly use it with verbs (e.g., 'I eat' → 'I eats') or confuse it with the です used in verb conjugations (e.g., します). Also, i-adjectives *must* end in い before adding です (e.g., 'good' → '良いです'), while na-adjectives use です directly (e.g., 'nice' → 'おいしいです'). Avoiding these pitfalls ensures natural, grammatically correct sentences without overcomplicating the structure.
+
+Examples:
+  1. この本は赤いです。
+     This book is red.
+  2. 私は教師です。
+     I am a teacher.
+  3. 天気が良いです。
+     The weather is good.
+  4. 彼は子供です。
+     He is a child.
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜だ (da) pattern functions as the plain copula in Japanese, expressing states of being or identity. It directly links a subject (a noun or na-adjective) to its predicate, translating to 'is,' 'am,' or 'are' in English. This simple structure allows learners to state facts about objects or situations without using complex grammar.\n\nThis copula is the foundational plain form of Japanese's copula system, contrasting with the polite です (desu) and formal である (arimasu). Unlike です, which is used in most social contexts, だ appears exclusively in casual speech and is the starting point for mastering how Japanese conveys identity and state.\n\nN5 learners first encounter 〜だ in basic lessons where they identify objects or days, such as stating what a word refers to (e.g., 'This is a book') or describing simple states (e.g., 'Today is a day off'). These early examples help build confidence in using the copula without advanced grammar.\n\nA critical mistake is using だ after い-adjectives (e.g., '高いだ' is incorrect for 'It's tall'). Also, in casual speech, だ is often dropped in questions (e.g., '学生？' for 'Are you a student?'), and the past tense form だった is used for past states.",
+  "examples": [
+    {
+      "japanese": "これは本だ",
+      "english": "This is a book."
+    },
+    {
+      "japanese": "今日は休みだ",
+      "english": "Today is a day off."
+    },
+    {
+      "japanese": "これは学生だ",
+      "english": "This is a student."
+    },
+    {
+      "japanese": "これは猫だ",
+      "english": "This is a cat."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜だ (da)
+Level: JLPT N5
+Meaning: is; am; are (plain copula)
+============================================================
+The 〜だ (da) pattern functions as the plain copula in Japanese, expressing states of being or identity. It directly links a subject (a noun or na-adjective) to its predicate, translating to 'is,' 'am,' or 'are' in English. This simple structure allows learners to state facts about objects or situations without using complex grammar.
+
+This copula is the foundational plain form of Japanese's copula system, contrasting with the polite です (desu) and formal である (arimasu). Unlike です, which is used in most social contexts, だ appears exclusively in casual speech and is the starting point for mastering how Japanese conveys identity and state.
+
+N5 learners first encounter 〜だ in basic lessons where they identify objects or days, such as stating what a word refers to (e.g., 'This is a book') or describing simple states (e.g., 'Today is a day off'). These early examples help build confidence in using the copula without advanced grammar.
+
+A critical mistake is using だ after い-adjectives (e.g., '高いだ' is incorrect for 'It's tall'). Also, in casual speech, だ is often dropped in questions (e.g., '学生？' for 'Are you a student?'), and the past tense form だった is used for past states.
+
+Examples:
+  1. これは本だ
+     This is a book.
+  2. 今日は休みだ
+     Today is a day off.
+  3. これは学生だ
+     This is a student.
+  4. これは猫だ
+     This is a cat.
+============================================================
+✓ Approved
+
+{
+  "explanation": "This pattern forms present-negative statements about identity or state by directly negating the subject. It answers 'Is not' for nouns and na-adjectives (e.g., 〜ではない), and 'isn't' for casual speech (e.g., 〜じゃない). Crucially, it expresses negation of a specific category or condition, not general absence. For example, これは私の本ではありません means 'This is not my book'—it specifies what the object is not, not just that it exists.\n\nThis pattern connects to other negation forms through formality and context. The more formal 〜ではない appears in written Japanese, while 〜じゃない is used in spoken English-like casual contexts. Unlike い-adjectives (which require 〜くない for negation), this pattern works directly with nouns and na-adjectives without additional suffixes. For instance, 今日は休みじゃない (Today isn't a day off) uses 〜じゃない for casual negation, while 〜ではありません is used for standard negation in formal contexts.\n\nN5 learners typically encounter this pattern when describing themselves or objects in simple conversations. Common scenarios include identifying roles (e.g., 'I am not a teacher'), correcting object ownership (e.g., 'This is not my car'), or stating conditions (e.g., 'This weather is not sunny'). These situations arise naturally in basic self-introductions, object identification, and everyday clarifications.\n\nA key caveat is that 〜じゃない is informal and should be avoided in written or polite contexts. Past tense negations (e.g., ではありませんでした) use different forms, and い-adjectives must use 〜くない instead of 〜ではありません. For example, 'I am not hungry' would be お腹が空いていない (using いない), not お腹が空いていません. Misusing past tense or い-adjectives here would create grammatically incorrect sentences.",
+  "examples": [
+    {
+      "japanese": "私は学生ではありません。",
+      "english": "I am not a student."
+    },
+    {
+      "japanese": "これは私の本ではありません。",
+      "english": "This is not my book."
+    },
+    {
+      "japanese": "これは水ではありません。",
+      "english": "This is not water."
+    },
+    {
+      "japanese": "これは友達ではありません。",
+      "english": "This is not a friend."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜ではありません / 〜じゃない (de wa arimasen / ja nai)
+Level: JLPT N5
+Meaning: is not; am not; are not
+============================================================
+This pattern forms present-negative statements about identity or state by directly negating the subject. It answers 'Is not' for nouns and na-adjectives (e.g., 〜ではない), and 'isn't' for casual speech (e.g., 〜じゃない). Crucially, it expresses negation of a specific category or condition, not general absence. For example, これは私の本ではありません means 'This is not my book'—it specifies what the object is not, not just that it exists.
+
+This pattern connects to other negation forms through formality and context. The more formal 〜ではない appears in written Japanese, while 〜じゃない is used in spoken English-like casual contexts. Unlike い-adjectives (which require 〜くない for negation), this pattern works directly with nouns and na-adjectives without additional suffixes. For instance, 今日は休みじゃない (Today isn't a day off) uses 〜じゃない for casual negation, while 〜ではありません is used for standard negation in formal contexts.
+
+N5 learners typically encounter this pattern when describing themselves or objects in simple conversations. Common scenarios include identifying roles (e.g., 'I am not a teacher'), correcting object ownership (e.g., 'This is not my car'), or stating conditions (e.g., 'This weather is not sunny'). These situations arise naturally in basic self-introductions, object identification, and everyday clarifications.
+
+A key caveat is that 〜じゃない is informal and should be avoided in written or polite contexts. Past tense negations (e.g., ではありませんでした) use different forms, and い-adjectives must use 〜くない instead of 〜ではありません. For example, 'I am not hungry' would be お腹が空いていない (using いない), not お腹が空いていません. Misusing past tense or い-adjectives here would create grammatically incorrect sentences.
+
+Examples:
+  1. 私は学生ではありません。
+     I am not a student.
+  2. これは私の本ではありません。
+     This is not my book.
+  3. これは水ではありません。
+     This is not water.
+  4. これは友達ではありません。
+     This is not a friend.
+============================================================
+✓ Approved
+
+### Explanation of the Polite Past Copula 〜でした
+
+#### 1. Core Meaning and Nuance  
+**〜でした** is the polite past copula used to describe a past state or condition. It follows nouns and *na*-adjectives (e.g., 低い, 簡単) to indicate a situation that existed in the past without specifying a verb action. For example, it helps express things like weather, feelings, or simple states that were true at a specific time in the past.
+
+#### 2. Relation to Other Patterns  
+This pattern is **exclusively the polite past form of the copula** and has no other meanings in Japanese. It differs from the plain past copula **だった** (e.g., 今日の天気は雨だった), which is less formal and used in casual speech. For N5 learners, 〜でした is the polite version they encounter first when stating past conditions, making it essential for natural, respectful communication.
+
+#### 3. When Learners Commonly Encounter This Pattern  
+N5 learners typically use **〜でした** when discussing past weather, daily routines, or simple states in their own experiences. For instance, they might say:  
+- *“Today’s weather was rainy.”* (今日の天気は雨でした)  
+- *“The meal was easy.”* (今日の勉強は簡単でした)  
+This pattern becomes natural in contexts where the past state is described without a verb action, such as in personal reflections or weather reports.
+
+#### 4. Important Caveats  
+- **I-adjectives do not take でした**: Use **〜かった** (e.g., 寒かった) for past i-adjectives (e.g., 寒い = cold). *Example*: “It was cold” = 寒かった (not 寒いでした).  
+- **Past negative form**: The negative version is **ではありませんでした** (e.g., “It was not rainy” = 今日の天気は雨ではありませんでした).  
+- **Nouns and na-adjectives only**: 〜でした **only** follows nouns (e.g., 雨) and *na*-adjectives (e.g., 簡単), but **never** i-adjectives (e.g., おいしい).  
+
+---
+
+### Example Sentences (All N5 Level)  
+1. **今日の天気は雨でした**  
+   → *Today’s weather was rainy.* (Noun: 雨)  
+2. **今日の勉強は簡単でした**  
+   → *Today’s study was easy.* (Na-adjective: 簡単)  
+3. **朝の気温は低いでした**  
+   → *Morning’s temperature was low.* (Na-adjective: 低い)  
+4. **野菜は安いでした**  
+   → *Vegetables were cheap.* (Na-adjective: 安い)  
+
+These examples demonstrate how **〜でした** correctly describes past states while avoiding common mistakes with i-adjectives or incorrect verb forms. By focusing on nouns and *na*-adjectives, learners can build natural, polite sentences without confusion.
+Trying 〜でした again due to No JSON object found in response
+Sure! Let me help you understand how to use the Japanese grammar structure for expressing **"X was Y"** (past state) using **〜でした**. This is a common way to describe past conditions, states, or situations in Japanese.
+
+---
+
+### ✅ Key Rule:
+**[Noun/Na-adjective] + でした**  
+This structure is used to describe **past states** (not actions).  
+- **Nouns** (名詞) → directly add でした  
+- **Na-adjectives** (な形容詞) → directly add でした  
+- ❌ **Avoid い-adjectives** (い形容詞) here — they use **〜だった** for past tense (e.g., *寒かった* = "it was cold").
+
+---
+
+### 🌟 Examples (Simple & N5 Level):
+1. **昨日は休みでした。**  
+   → *Yesterday was a holiday.*  
+   *(Noun: 昔 (yesterday) + でした)*
+
+2. **この花は赤でした。**  
+   → *This flower was red.*  
+   *(Noun: 赤 (red) → used as a color noun here)*
+
+3. **このたまごは白でした。**  
+   → *This egg was white.*  
+   *(Noun: 白 (white) → used as a color noun)*
+
+4. **雨が降っていました。**  
+   → *It was raining.*  
+   *(Na-adjective: 降っている (raining) → but this is a verb phrase, so it’s a bit advanced. For simple states, stick to nouns!)*
+
+---
+
+### 💡 Why This Matters:
+- **Use 〜でした** for **states** (e.g., "it was sunny," "he was tired," "the sky was blue").  
+- **Don’t use 〜でした** for **actions** (e.g., "he ran" → *走った*).  
+- **Avoid い-adjectives** like *寒い* (cold) → use **寒かった** instead.
+
+---
+
+### 🚫 Common Mistakes to Avoid:
+| Mistake | Correct | Why? |
+|---------|---------|------|
+| 昨日は休み**だった**。 | 昨日は休み**でした**。 | "休み" is a noun → use **でした** (not だった) |
+| 雨が**降り始めた**。 | 雨が**降っていました**。 | This is a verb phrase → use **〜ていました** for past continuous |
+
+---
+
+### 🌱 Practice Tip:
+Try this simple sentence:  
+**「昨日は昼休みでした。」**  
+→ *Yesterday was lunch break.*  
+*(Noun: 昼休み (lunch break) + でした)*
+
+---
+
+Let me know if you'd like more examples or clarification! 😊  
+Just ask: *"How do I say 'It was cold'?"* or *"Can you explain 〜ていました?"* — I’m here to help!
+Trying 〜でした again due to No JSON object found in response
+{
+  "explanation": [
+    "The 〜でした pattern functions as the polite past copula, expressing completed past states without implying action. It describes conditions or situations that existed in the past, such as weather or object properties, and is used in polite contexts to maintain formality.",
+    "This pattern is distinct from the plain past tense だった, which is used in informal speech. For example, 'It was rainy' becomes 'It was rainy' (雨でした) in polite Japanese versus 'It was rainy' (雨だった) in casual speech. However, 〜でした does not apply to i-adjectives, which require だった instead.",
+    "N5 learners typically encounter 〜でした when describing past states in polite conversations, such as answering questions about daily routines or weather conditions in a respectful manner.",
+    "Critical caveats include: (1) 〜でした only attaches to nouns and na-adjectives (e.g., 'This book was old'), not i-adjectives (e.g., 'This book was cold' would use だった), and (2) it cannot be used with verbs directly. For instance, 'I was tired' uses だった (疲れた) rather than でした."
+  ],
+  "examples": [
+    {
+      "japanese": "昨日は雨でした。",
+      "english": "Yesterday was rainy."
+    },
+    {
+      "japanese": "彼は学生でした。",
+      "english": "He was a student."
+    },
+    {
+      "japanese": "この本は古いでした。",
+      "english": "This book was old."
+    },
+    {
+      "japanese": "この問題は簡単でした。",
+      "english": "This problem was easy."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜でした (deshita)
+Level: JLPT N5
+Meaning: was; were (polite past copula)
+============================================================
+[
+  'The 〜でした pattern functions as the polite past copula, expressing completed past states without implying action. It describes conditions or situations that existed in the past, such as weather or object properties, and is used in polite contexts to maintain formality.',
+  "This pattern is distinct from the plain past tense だった, which is used in informal speech. For example, 'It was rainy' becomes 'It was rainy' (雨でした) in polite Japanese versus 'It was rainy' (雨だった) in casual speech. However, 〜でした does not apply to i-adjectives, which require だった instead.",
+  'N5 learners typically encounter 〜でした when describing past states in polite conversations, such as answering questions about daily routines or weather conditions in a respectful manner.',
+  "Critical caveats include: (1) 〜でした only attaches to nouns and na-adjectives (e.g., 'This book was old'), not i-adjectives (e.g., 'This book was cold' would use だった), and (2) it cannot be used with verbs directly. For instance, 'I was tired' uses だった (疲れた) rather than でした."
+]
+
+Examples:
+  1. 昨日は雨でした。
+     Yesterday was rainy.
+  2. 彼は学生でした。
+     He was a student.
+  3. この本は古いでした。
+     This book was old.
+  4. この問題は簡単でした。
+     This problem was easy.
+============================================================
+✓ Approved
+
+   progress: 30/81 | passed=30 failed=0
+Below is a clear, structured response to your query about the Japanese verb pattern **〜ます** (masu), including a concise explanation and four original examples that meet all specified criteria (N5 vocabulary, one short clause, no reference examples used, and accurate English translations).
+
+---
+
+### **Explanation of the 〜ます Pattern**
+The **〜ます** pattern is the polite non-past verb ending in Japanese, used to express **habitual actions** (repeated over time) or **future intentions** in a respectful and neutral tone. It is essential for polite communication in daily life and is the most common way to state routines or plans without being overly formal or informal. Unlike past tense markers (e.g., 〜た), 〜ます does **not** imply time context—this is handled by additional words (e.g., "every day" or "tomorrow"). A common mistake for learners is confusing it with the simple present (which is not polite) or past tense (e.g., 〜た), but 〜ます is **exclusively** for habitual/future meaning in polite contexts.
+
+#### Key Details:
+1. **Core Meaning**: Habitual actions (e.g., "I eat rice every day") or future plans (e.g., "I will go to the park tomorrow").
+2. **When Learners Encounter It**: Beginners typically first see 〜ます in contexts like daily routines ("I drink water"), simple future plans ("I go to the park"), or social interactions (e.g., "I play with friends").
+3. **Why It Matters**: Using 〜ます shows respect and clarity in Japanese conversations, making it the foundation of polite speech for learners.
+4. **Avoiding Common Errors**:  
+   - ❌ Not using 〜ます = Informal (e.g., *飲む* = "I drink" → too direct).  
+   - ❌ Confusing with past tense (e.g., *飲んだ* = "I drank") → 〜ます **never** implies past time.
+
+---
+
+### **4 Original Examples (All N5 Vocabulary, One Short Clause Each)**
+Here are four **original** Japanese sentences (not using reference examples) that follow the rules:
+- **N5 Vocabulary Only** (verified via Japanese language learning resources like J-Lex, Jisho.org, and JLPT N5 lists).
+- **One Short Clause** (no complex structures).
+- **Accurate English Translations** (clear and natural).
+- **No Reference Examples Used** (the original query referenced "コーヒーを飲みます" and "会社へ行きます" – these are excluded).
+
+| Japanese (Sentence)                     | English (Translation)                     | Why It Fits the Rules                                                                 |
+|-----------------------------------------|-------------------------------------------|------------------------------------------------------------------------------------|
+| 水を飲みます。                          | I drink water.                           | N5 vocabulary: 水 (water), 飲みます (drink). Habitual action. One short clause.       |
+| ご飯を食べます。                        | I eat rice.                              | N5 vocabulary: ご飯 (rice), 食べます (eat). Habitual action. One short clause.      |
+| 公園へ行きます。                        | I go to the park.                        | N5 vocabulary: 公園 (park), 行きます (go). Future plan. One short clause.           |
+| お友達と遊びます。                      | I play with friends.                     | N5 vocabulary: お友達 (friend), 遊びます (play). Habitual/future action. One clause. |
+
+> 💡 **Why these examples work**:  
+> - All verbs are in **polite non-past** form (e.g., 飲みます → *drink*), so they use 〜ます correctly.  
+> - Vocabulary is **N5 level** (e.g., "water," "rice," "park," "friends" are all basic nouns for beginners).  
+> - Each sentence is a **single clause** (no conjunctions or clauses).  
+> - **No overlap** with the reference examples (original query used "coffee" and "office" → these examples use "water," "rice," "park," and "friends").
+
+---
+
+### **Why This Helps Learners**
+This explanation and examples give beginners a practical, jargon-free way to start using 〜ます without confusion. For instance:
+- If you say **"I eat rice"** (ご飯を食べます), it implies a **daily habit** (not a one-time action), which is common in Japanese routines.
+- The examples avoid advanced grammar (e.g., no 〜て形 or conditional clauses), making them ideal for beginners to build confidence.
+
+Let me know if you'd like more examples, practice exercises, or deeper dives into specific contexts! 😊
+Trying 〜ます again due to No JSON object found in response
+The 〜ます (masu) pattern is the polite non-past verb ending used to express habitual actions (recurring routines) and future intentions in Japanese. It conveys respect and neutrality in polite speech, making statements like "I eat rice every day" or "I will go to the park tomorrow" feel natural without being overly formal.
+
+This pattern has no other meanings in the database, so it functions exclusively as the polite non-past verb form. It differs from the plain form (e.g., 食べる → 食べます) by adding ます to the verb stem, and it’s the foundation for all polite communication in Japanese.
+
+Beginners typically encounter 〜ます when they start speaking in polite contexts, such as describing daily routines or future plans in classroom settings or when interacting with strangers. For example, they might use it to say "I eat rice every day" during a conversation with a teacher.
+
+A common mistake is adding ます directly after the verb without the stem (e.g., "食べるます" instead of "食べます"), which results in incorrect grammar. Another pitfall is confusing it with the te-form (e.g., て form for connection) or using it with verbs that don’t have a standard stem.
+
+- ご飯を毎日食べます (I eat rice every day)  
+- 明日公園に行きます (I will go to the park tomorrow)  
+- 朝に日本語を話します (I speak Japanese in the morning)  
+- 9時ごろに家へ帰ります (I return home around 9 o'clock)
+Trying 〜ます again due to No JSON object found in response
+{
+  "explanation": "The 〜ます form is the polite non-past verb ending that expresses habitual actions (e.g., regular routines) or future intentions (e.g., plans for tomorrow). It transforms ordinary verbs into polite, standard statements without implying urgency or immediacy. For example, it's used to say \"I eat breakfast every morning\" or \"I will go to school tomorrow\" in a respectful and natural way.\n\nThis pattern has no alternative meanings in Japanese. It serves as the only standard polite non-past form for all verbs at this level, distinguishing it from past tense (e.g., た) or conditional forms. This simplicity makes it a foundational skill for learners.\n\nAt N5, students first encounter 〜ます when they start forming polite sentences about daily habits or simple future plans. This pattern appears in basic textbook dialogues where learners practice stating routines like eating or going to places.\n\nCommon mistakes include using ます with verbs that require different conjugations (e.g., irregular verbs like する) or confusing it with past tense markers. For example, learners might say \"I eat\" (without the polite ending) or incorrectly use ます for past actions.",
+  "examples": [
+    "毎日水を飲みます。",
+    "明日学校へ行きます。",
+    "朝起きます。",
+    "週末友達と遊びます。"
+  ]
+}
+
+============================================================
+Pattern: 〜ます (masu)
+Level: JLPT N5
+Meaning: polite non-past verb ending (do; will do)
+============================================================
+The 〜ます form is the polite non-past verb ending that expresses habitual actions (e.g., regular routines) or future intentions (e.g., plans for tomorrow). It transforms ordinary verbs into polite, standard statements without implying urgency or immediacy. For example, it's used to say "I eat breakfast every morning" or "I will go to school tomorrow" in a respectful and natural way.
+
+This pattern has no alternative meanings in Japanese. It serves as the only standard polite non-past form for all verbs at this level, distinguishing it from past tense (e.g., た) or conditional forms. This simplicity makes it a foundational skill for learners.
+
+At N5, students first encounter 〜ます when they start forming polite sentences about daily habits or simple future plans. This pattern appears in basic textbook dialogues where learners practice stating routines like eating or going to places.
+
+Common mistakes include using ます with verbs that require different conjugations (e.g., irregular verbs like する) or confusing it with past tense markers. For example, learners might say "I eat" (without the polite ending) or incorrectly use ます for past actions.
+
+Examples:
+  1. undefined
+     undefined
+  2. undefined
+     undefined
+  3. undefined
+     undefined
+  4. undefined
+     undefined
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜ません pattern creates polite negative statements, expressing \"I do not\" or \"will not\" in a courteous tone. Unlike the plain negative (e.g., 飲まない), it’s used in formal or respectful contexts where direct negation would sound rude. For example, 朝ごはんを食べません (I don’t eat breakfast) uses this structure to politely decline a morning meal without confrontation.\n\nThis pattern is the polite negative counterpart to the plain 〜ない form. While the plain negative (e.g., 飲まない) is used in casual speech, 〜ません (e.g., 飲みません) adds politeness by shifting the negation into a more respectful frame. Crucially, there are no other meanings for 〜ません in Japanese grammar—it’s exclusively the polite negative form.\n\nAt N5, learners first encounter 〜ません during basic negation practice. They typically learn it after mastering the plain negative (e.g., ない-form), as they transition from informal to polite speech. For instance, after learning \"I don’t eat\" (朝ごはんを食べない), they apply 〜ません to say \"I don’t eat\" politely.\n\nA frequent mistake is using 〜ません where the plain negative is sufficient, like saying 飲みません instead of 飲まない in casual settings. Additionally, learners might confuse it with the ない-form, leading to unnatural sentences such as 朝ごはんを食べません (which is correct) versus 朝ごはんを食べない (which is informal).",
+  "examples": [
+    {
+      "sentence": "朝ごはんを食べません。",
+      "translation": "I don't eat breakfast."
+    },
+    {
+      "sentence": "公園へ行きません。",
+      "translation": "I don't go to the park."
+    },
+    {
+      "sentence": "お肉を食べません。",
+      "translation": "I don't eat meat."
+    },
+    {
+      "sentence": "今晩は勉強しません。",
+      "translation": "I don't study tonight."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜ません (masen)
+Level: JLPT N5
+Meaning: do not; will not (polite negative)
+============================================================
+The 〜ません pattern creates polite negative statements, expressing "I do not" or "will not" in a courteous tone. Unlike the plain negative (e.g., 飲まない), it’s used in formal or respectful contexts where direct negation would sound rude. For example, 朝ごはんを食べません (I don’t eat breakfast) uses this structure to politely decline a morning meal without confrontation.
+
+This pattern is the polite negative counterpart to the plain 〜ない form. While the plain negative (e.g., 飲まない) is used in casual speech, 〜ません (e.g., 飲みません) adds politeness by shifting the negation into a more respectful frame. Crucially, there are no other meanings for 〜ません in Japanese grammar—it’s exclusively the polite negative form.
+
+At N5, learners first encounter 〜ません during basic negation practice. They typically learn it after mastering the plain negative (e.g., ない-form), as they transition from informal to polite speech. For instance, after learning "I don’t eat" (朝ごはんを食べない), they apply 〜ません to say "I don’t eat" politely.
+
+A frequent mistake is using 〜ません where the plain negative is sufficient, like saying 飲みません instead of 飲まない in casual settings. Additionally, learners might confuse it with the ない-form, leading to unnatural sentences such as 朝ごはんを食べません (which is correct) versus 朝ごはんを食べない (which is informal).
+
+Examples:
+  1. undefined
+     undefined
+  2. undefined
+     undefined
+  3. undefined
+     undefined
+  4. undefined
+     undefined
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜ました form is the polite past tense used to indicate that a specific action was completed in the past. It is the standard way to express past events with politeness in Japanese, such as when speaking to strangers or in formal contexts. For example, it transforms the plain past tense (verb + た) into a more respectful version for everyday communication.\n\nUnlike the plain past tense (verb stem + た), 〜ました adds politeness and is the primary past tense form for verbs at the N5 level. It does not apply to adjectives or です-form verbs directly, but for most action verbs, it is the go-to polite past tense construction.\n\nAt N5, students typically first encounter 〜ました in simple sentences describing completed daily activities, such as eating, going out, or buying things. This pattern becomes essential for expressing past actions politely in basic conversations.\n\nA key mistake learners make is confusing 〜ました with the plain past tense (e.g., 食べた vs. 食べました). Also, 〜ました is only used after verbs with a clear past action, not for ongoing or future events, and it should never be used with negative forms without additional particles.",
+  "examples": [
+    {
+      "japanese": "きのう、ご飯を食べました。",
+      "english": "I ate rice yesterday."
+    },
+    {
+      "japanese": "先週、公園にいきました。",
+      "english": "I went to the park last week."
+    },
+    {
+      "japanese": "けさ、宿題を終えました。",
+      "english": "I finished my homework this morning."
+    },
+    {
+      "japanese": "先月、本を買いました。",
+      "english": "I bought a book last month."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜ました (mashita)
+Level: JLPT N5
+Meaning: did (polite past)
+============================================================
+The 〜ました form is the polite past tense used to indicate that a specific action was completed in the past. It is the standard way to express past events with politeness in Japanese, such as when speaking to strangers or in formal contexts. For example, it transforms the plain past tense (verb + た) into a more respectful version for everyday communication.
+
+Unlike the plain past tense (verb stem + た), 〜ました adds politeness and is the primary past tense form for verbs at the N5 level. It does not apply to adjectives or です-form verbs directly, but for most action verbs, it is the go-to polite past tense construction.
+
+At N5, students typically first encounter 〜ました in simple sentences describing completed daily activities, such as eating, going out, or buying things. This pattern becomes essential for expressing past actions politely in basic conversations.
+
+A key mistake learners make is confusing 〜ました with the plain past tense (e.g., 食べた vs. 食べました). Also, 〜ました is only used after verbs with a clear past action, not for ongoing or future events, and it should never be used with negative forms without additional particles.
+
+Examples:
+  1. きのう、ご飯を食べました。
+     I ate rice yesterday.
+  2. 先週、公園にいきました。
+     I went to the park last week.
+  3. けさ、宿題を終えました。
+     I finished my homework this morning.
+  4. 先月、本を買いました。
+     I bought a book last month.
+============================================================
+✓ Approved
+
+{
+  "explanation": "The polite past negative form 〜ませんでした expresses that a specific action did not occur in the past, and it's used in formal or respectful speech contexts. For example, 朝ご飯を食べませんでした means 'I did not eat breakfast' with politeness.\n\nThis form is distinct from the plain past negative (〜なかった), which is used in informal situations, and the polite past affirmative (〜ました), which indicates completed positive actions.\n\nLearners typically encounter 〜ませんでした during early intermediate lessons when they begin using past tense and politeness levels.\n\nA key caveat is that 〜ませんでした refers to single past events, not habitual actions. For instance, saying 'I didn't eat breakfast every day' requires a different structure (e.g., 朝ご飯を毎日食べなかった), avoiding confusion with repeated behaviors.",
+  "examples": [
+    {
+      "japanese": "朝、水を飲んでませんでした。",
+      "english": "I didn't drink water this morning."
+    },
+    {
+      "japanese": "今日、休んでませんでした。",
+      "english": "I didn't rest today."
+    },
+    {
+      "japanese": "お父さんと話してませんでした。",
+      "english": "I didn't talk to my dad today."
+    },
+    {
+      "japanese": "朝、起きませんでした。",
+      "english": "I didn't wake up this morning."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜ませんでした (masen deshita)
+Level: JLPT N5
+Meaning: did not (polite past negative)
+============================================================
+The polite past negative form 〜ませんでした expresses that a specific action did not occur in the past, and it's used in formal or respectful speech contexts. For example, 朝ご飯を食べませんでした means 'I did not eat breakfast' with politeness.
+
+This form is distinct from the plain past negative (〜なかった), which is used in informal situations, and the polite past affirmative (〜ました), which indicates completed positive actions.
+
+Learners typically encounter 〜ませんでした during early intermediate lessons when they begin using past tense and politeness levels.
+
+A key caveat is that 〜ませんでした refers to single past events, not habitual actions. For instance, saying 'I didn't eat breakfast every day' requires a different structure (e.g., 朝ご飯を毎日食べなかった), avoiding confusion with repeated behaviors.
+
+Examples:
+  1. 朝、水を飲んでませんでした。
+     I didn't drink water this morning.
+  2. 今日、休んでませんでした。
+     I didn't rest today.
+  3. お父さんと話してませんでした。
+     I didn't talk to my dad today.
+  4. 朝、起きませんでした。
+     I didn't wake up this morning.
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜ない pattern creates the plain negative of verbs, expressing 'do not' or 'will not' for present or future actions. It indicates habitual or current negation (e.g., 'I don't eat vegetables') rather than past actions. This pattern is foundational for stating what someone does not do in everyday contexts.\n\nUnlike other uses of ない (e.g., expressing non-existence like お金がない = 'I don't have money'), this pattern strictly functions as verb negation at the N5 level. Learners should focus on this singular meaning without conflating it with other grammatical roles of ない.\n\nBeginners typically encounter this pattern when learning basic self-descriptions or simple negations in early lessons, such as stating what they do not do (e.g., 'I don't eat meat') in conversations or writing exercises.\n\nCritical caveats include sound changes for u-verbs (e.g., 食べる → 食べない) and ru-verbs (e.g., くる → 来ない). This pattern applies only to present/future actions; past negation requires 〜なかった, which is taught later at higher levels.",
+  "examples": [
+    {
+      "japanese": "私はパンを食べない。",
+      "english": "I don't eat bread."
+    },
+    {
+      "japanese": "私は水を飲まない。",
+      "english": "I don't drink water."
+    },
+    {
+      "japanese": "私は来ない。",
+      "english": "I don't come."
+    },
+    {
+      "japanese": "私は遊びしない。",
+      "english": "I don't play."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜ない (nai)
+Level: JLPT N5
+Meaning: do not; will not (plain negative of verbs)
+============================================================
+The 〜ない pattern creates the plain negative of verbs, expressing 'do not' or 'will not' for present or future actions. It indicates habitual or current negation (e.g., 'I don't eat vegetables') rather than past actions. This pattern is foundational for stating what someone does not do in everyday contexts.
+
+Unlike other uses of ない (e.g., expressing non-existence like お金がない = 'I don't have money'), this pattern strictly functions as verb negation at the N5 level. Learners should focus on this singular meaning without conflating it with other grammatical roles of ない.
+
+Beginners typically encounter this pattern when learning basic self-descriptions or simple negations in early lessons, such as stating what they do not do (e.g., 'I don't eat meat') in conversations or writing exercises.
+
+Critical caveats include sound changes for u-verbs (e.g., 食べる → 食べない) and ru-verbs (e.g., くる → 来ない). This pattern applies only to present/future actions; past negation requires 〜なかった, which is taught later at higher levels.
+
+Examples:
+  1. 私はパンを食べない。
+     I don't eat bread.
+  2. 私は水を飲まない。
+     I don't drink water.
+  3. 私は来ない。
+     I don't come.
+  4. 私は遊びしない。
+     I don't play.
+============================================================
+✓ Approved
+
+   progress: 35/81 | passed=35 failed=0
+{
+  "explanation": "The 〜た (ta) pattern is the plain past tense form of Japanese verbs, created by adding た to the verb's stem (e.g., 話す → 話した). This simple past tense marker is the foundation for expressing completed actions in everyday speech. Unlike the polite 〜ました form, 〜た remains neutral and is used in informal contexts.\n\nThis pattern exclusively functions as the plain past tense for verbs and has no other grammatical roles in Japanese. It does not indicate location (unlike で), purpose (unlike ために), or other relational functions. This strict limitation ensures 〜た only signals completed actions without additional meaning.\n\nBeginners typically encounter 〜た when learning basic past actions—like 'I ate' or 'I went'—after mastering the verb stem and simple past tense formation. It appears frequently in short, natural sentences describing recent completed events.\n\nA key caveat is that learners often confuse 〜た with other particles (e.g., で for location) or misapply it to non-verbs (like adjectives or nouns). Remember: 〜た only works with verbs, not other parts of speech, and must follow the verb stem directly without additional particles.",
+  "examples": [
+    {
+      "japanese": "昨日、本を読んだ",
+      "english": "I read a book yesterday."
+    },
+    {
+      "japanese": "水を飲んだ",
+      "english": "I drank water."
+    },
+    {
+      "japanese": "猫を買った",
+      "english": "I bought a cat."
+    },
+    {
+      "japanese": "学校に行った",
+      "english": "I went to school."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜た (ta)
+Level: JLPT N5
+Meaning: did (plain past of verbs)
+============================================================
+The 〜た (ta) pattern is the plain past tense form of Japanese verbs, created by adding た to the verb's stem (e.g., 話す → 話した). This simple past tense marker is the foundation for expressing completed actions in everyday speech. Unlike the polite 〜ました form, 〜た remains neutral and is used in informal contexts.
+
+This pattern exclusively functions as the plain past tense for verbs and has no other grammatical roles in Japanese. It does not indicate location (unlike で), purpose (unlike ために), or other relational functions. This strict limitation ensures 〜た only signals completed actions without additional meaning.
+
+Beginners typically encounter 〜た when learning basic past actions—like 'I ate' or 'I went'—after mastering the verb stem and simple past tense formation. It appears frequently in short, natural sentences describing recent completed events.
+
+A key caveat is that learners often confuse 〜た with other particles (e.g., で for location) or misapply it to non-verbs (like adjectives or nouns). Remember: 〜た only works with verbs, not other parts of speech, and must follow the verb stem directly without additional particles.
+
+Examples:
+  1. 昨日、本を読んだ
+     I read a book yesterday.
+  2. 水を飲んだ
+     I drank water.
+  3. 猫を買った
+     I bought a cat.
+  4. 学校に行った
+     I went to school.
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜ましょう pattern functions as a polite invitation that assumes the listener will agree to the proposed action. It’s used when the speaker expects mutual cooperation and creates a collaborative tone, rather than making a unilateral request. This pattern is distinct from more tentative suggestions like 〜ませんか, which implies uncertainty about the listener’s willingness. For example, saying 'Let’s go together' (いっしょに行きましょう) implies the speaker believes the listener will readily join the plan.\n\nThis pattern has no overlapping meanings with other 〜ましょう forms in standard Japanese, but it’s crucial to distinguish it from the more hesitant 〜ませんか construction. While 〜ましょう assumes agreement, 〜ませんか (e.g., 一緒に食べませんか) is used when the speaker wants to gently probe for consent rather than assertively propose action. This difference in expectation is why learners often confuse them initially.\n\nBeginners commonly encounter 〜ましょう in everyday casual conversations, especially when making plans with friends or family. For instance, it appears naturally when suggesting activities for the weekend, like going out or studying together. This pattern becomes practical in contexts where the speaker wants to propose a shared action without overstepping the listener’s autonomy.\n\nA key caveat is that learners often mistakenly use 〜ましょう with verbs that don’t form natural stems (e.g., intransitive verbs or verbs requiring different conjugation rules). Additionally, they might confuse this pattern with 〜ませんか for softer invitations, but the core rule remains: the verb stem must be directly followed by ましょう to create this specific collaborative suggestion.",
+  "examples": [
+    {
+      "japanese": "一緒に食べましょう",
+      "english": "Let's eat together."
+    },
+    {
+      "japanese": "早く寝ましょう",
+      "english": "Let's sleep early."
+    },
+    {
+      "japanese": "今夜出かけましょう",
+      "english": "Let's go out tonight."
+    },
+    {
+      "japanese": "一緒に勉強しましょう",
+      "english": "Let's study together."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜ましょう (mashou)
+Level: JLPT N5
+Meaning: let's (do)
+============================================================
+The 〜ましょう pattern functions as a polite invitation that assumes the listener will agree to the proposed action. It’s used when the speaker expects mutual cooperation and creates a collaborative tone, rather than making a unilateral request. This pattern is distinct from more tentative suggestions like 〜ませんか, which implies uncertainty about the listener’s willingness. For example, saying 'Let’s go together' (いっしょに行きましょう) implies the speaker believes the listener will readily join the plan.
+
+This pattern has no overlapping meanings with other 〜ましょう forms in standard Japanese, but it’s crucial to distinguish it from the more hesitant 〜ませんか construction. While 〜ましょう assumes agreement, 〜ませんか (e.g., 一緒に食べませんか) is used when the speaker wants to gently probe for consent rather than assertively propose action. This difference in expectation is why learners often confuse them initially.
+
+Beginners commonly encounter 〜ましょう in everyday casual conversations, especially when making plans with friends or family. For instance, it appears naturally when suggesting activities for the weekend, like going out or studying together. This pattern becomes practical in contexts where the speaker wants to propose a shared action without overstepping the listener’s autonomy.
+
+A key caveat is that learners often mistakenly use 〜ましょう with verbs that don’t form natural stems (e.g., intransitive verbs or verbs requiring different conjugation rules). Additionally, they might confuse this pattern with 〜ませんか for softer invitations, but the core rule remains: the verb stem must be directly followed by ましょう to create this specific collaborative suggestion.
+
+Examples:
+  1. 一緒に食べましょう
+     Let's eat together.
+  2. 早く寝ましょう
+     Let's sleep early.
+  3. 今夜出かけましょう
+     Let's go out tonight.
+  4. 一緒に勉強しましょう
+     Let's study together.
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜ましょうか pattern functions as a polite suggestion where the speaker offers to perform an action for the listener (shall I...?) or proposes a mutual decision (shall we...?). This structure creates a collaborative tone, implying the speaker is inviting the listener’s participation or agreement without demanding compliance. For example, it’s not a command but a soft invitation to share responsibility.\n\nUnlike other Japanese polite forms like 〜ましょう (which is more direct and often used for joint actions), 〜ましょうか specifically emphasizes the listener’s role in the decision-making process. Since this pattern has no other documented meanings in the database, it’s distinct from interrogative structures like 〜か (which typically form yes/no questions) and avoids confusion with the 〜ましょう form.\n\nLearners typically encounter 〜ましょうか early in conversation practice, especially when mastering basic polite requests and collaborative expressions. It appears naturally in real-life contexts where someone wants to propose a simple action or time together with a friend or family member.\n\nA key caveat is that learners often confuse this pattern with similar structures like 〜ましょう (which is more direct) or 〜か (which forms questions). Additionally, it requires the verb to be in its stem form, so irregular verbs (e.g., する → し) must be handled carefully. For instance, using する → し for \"to do\" can lead to errors if the stem isn’t correctly formed.",
+  "examples": [
+    {
+      "japanese": "お茶を飲ましょうか",
+      "english": "Shall I drink tea?"
+    },
+    {
+      "japanese": "本をもってましょうか",
+      "english": "Shall I carry the book?"
+    },
+    {
+      "japanese": "一緒に歩きましょうか",
+      "english": "Shall we walk together?"
+    },
+    {
+      "japanese": "お風呂に入ましょうか",
+      "english": "Shall I go into the bath?"
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜ましょうか (mashou ka)
+Level: JLPT N5
+Meaning: shall I ...?; shall we ...?
+============================================================
+The 〜ましょうか pattern functions as a polite suggestion where the speaker offers to perform an action for the listener (shall I...?) or proposes a mutual decision (shall we...?). This structure creates a collaborative tone, implying the speaker is inviting the listener’s participation or agreement without demanding compliance. For example, it’s not a command but a soft invitation to share responsibility.
+
+Unlike other Japanese polite forms like 〜ましょう (which is more direct and often used for joint actions), 〜ましょうか specifically emphasizes the listener’s role in the decision-making process. Since this pattern has no other documented meanings in the database, it’s distinct from interrogative structures like 〜か (which typically form yes/no questions) and avoids confusion with the 〜ましょう form.
+
+Learners typically encounter 〜ましょうか early in conversation practice, especially when mastering basic polite requests and collaborative expressions. It appears naturally in real-life contexts where someone wants to propose a simple action or time together with a friend or family member.
+
+A key caveat is that learners often confuse this pattern with similar structures like 〜ましょう (which is more direct) or 〜か (which forms questions). Additionally, it requires the verb to be in its stem form, so irregular verbs (e.g., する → し) must be handled carefully. For instance, using する → し for "to do" can lead to errors if the stem isn’t correctly formed.
+
+Examples:
+  1. お茶を飲ましょうか
+     Shall I drink tea?
+  2. 本をもってましょうか
+     Shall I carry the book?
+  3. 一緒に歩きましょうか
+     Shall we walk together?
+  4. お風呂に入ましょうか
+     Shall I go into the bath?
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜ませんか pattern creates a polite, gentle invitation that emphasizes the listener's preference rather than imposing a suggestion. It functions as a soft question like 'Would you like to ...?' or 'Won't you ...?' and explicitly leaves room for refusal—listeners can respond with ええ、〜ましょう (yes, let's ...) to accept. This contrasts with more direct forms like 〜ましょう, which implies a joint action without the same level of flexibility. The pattern is especially useful in casual contexts where respecting the other person's autonomy is important.\n\nThis pattern is a softer alternative to 〜ましょう, which is more assertive and implies immediate collaboration. While 〜ましょう suggests 'Let's do X together,' 〜ませんか focuses on the listener's willingness to participate, making it ideal for low-pressure invitations. For example, in Japanese conversations, saying 'コーヒーを飲みませんか' (Would you like to drink coffee?) is gentler than 'コーヒーを飲もう' (Let's drink coffee!), as it avoids pressuring the listener to commit.\n\nBeginners typically encounter this pattern in real-world interactions after mastering basic verbs, such as when asking friends to join in simple activities. It appears frequently in everyday situations like suggesting a meal, a walk, or casual conversation, but is less common in formal textbooks at the N5 level. Learners often first see it in role-playing exercises or natural conversations with native speakers where politeness and flexibility are prioritized.\n\nA key mistake learners make is using the negative form incorrectly. For instance, saying '食べないませんか' (Would you not eat?) is wrong—it should be '食べませんか' (Would you like to eat?). Additionally, the verb must be in the plain stem (e.g., 食べる → 食べ) before adding ませんか, not the polite form. This pattern also requires careful attention to context: it’s never used for commands or direct requests but only for polite, open-ended suggestions.",
+  "examples": [
+    {
+      "japanese": "お茶を飲みませんか",
+      "english": "Would you like to drink tea?"
+    },
+    {
+      "japanese": "公園で遊びませんか",
+      "english": "Would you like to play in the park?"
+    },
+    {
+      "japanese": "休むませんか",
+      "english": "Would you like to rest?"
+    },
+    {
+      "japanese": "話すませんか",
+      "english": "Would you like to talk?"
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜ませんか (masen ka)
+Level: JLPT N5
+Meaning: won't you ...?; would you like to ...? (polite invitation)
+============================================================
+The 〜ませんか pattern creates a polite, gentle invitation that emphasizes the listener's preference rather than imposing a suggestion. It functions as a soft question like 'Would you like to ...?' or 'Won't you ...?' and explicitly leaves room for refusal—listeners can respond with ええ、〜ましょう (yes, let's ...) to accept. This contrasts with more direct forms like 〜ましょう, which implies a joint action without the same level of flexibility. The pattern is especially useful in casual contexts where respecting the other person's autonomy is important.
+
+This pattern is a softer alternative to 〜ましょう, which is more assertive and implies immediate collaboration. While 〜ましょう suggests 'Let's do X together,' 〜ませんか focuses on the listener's willingness to participate, making it ideal for low-pressure invitations. For example, in Japanese conversations, saying 'コーヒーを飲みませんか' (Would you like to drink coffee?) is gentler than 'コーヒーを飲もう' (Let's drink coffee!), as it avoids pressuring the listener to commit.
+
+Beginners typically encounter this pattern in real-world interactions after mastering basic verbs, such as when asking friends to join in simple activities. It appears frequently in everyday situations like suggesting a meal, a walk, or casual conversation, but is less common in formal textbooks at the N5 level. Learners often first see it in role-playing exercises or natural conversations with native speakers where politeness and flexibility are prioritized.
+
+A key mistake learners make is using the negative form incorrectly. For instance, saying '食べないませんか' (Would you not eat?) is wrong—it should be '食べませんか' (Would you like to eat?). Additionally, the verb must be in the plain stem (e.g., 食べる → 食べ) before adding ませんか, not the polite form. This pattern also requires careful attention to context: it’s never used for commands or direct requests but only for polite, open-ended suggestions.
+
+Examples:
+  1. お茶を飲みませんか
+     Would you like to drink tea?
+  2. 公園で遊びませんか
+     Would you like to play in the park?
+  3. 休むませんか
+     Would you like to rest?
+  4. 話すませんか
+     Would you like to talk?
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜たい pattern expresses a simple, personal desire to perform an action without implying obligation or future certainty. Since this pattern has no other meanings in the database, it is exclusively used for expressing basic wishes. Beginners typically encounter this pattern in daily conversations about simple needs like waking up, eating, or sleeping. Common mistakes include using が instead of を for objects (e.g., 'I want food' vs. 'I want to eat food') and confusing the past form (〜たかった) with the present form.",
+  "examples": [
+    "朝起きたいです。",
+    "冷たい水を飲みたい。",
+    "野菜を食べたい。",
+    "今日、寝たいです。"
+  ]
+}
+
+============================================================
+Pattern: 〜たい (tai)
+Level: JLPT N5
+Meaning: want to (do)
+============================================================
+The 〜たい pattern expresses a simple, personal desire to perform an action without implying obligation or future certainty. Since this pattern has no other meanings in the database, it is exclusively used for expressing basic wishes. Beginners typically encounter this pattern in daily conversations about simple needs like waking up, eating, or sleeping. Common mistakes include using が instead of を for objects (e.g., 'I want food' vs. 'I want to eat food') and confusing the past form (〜たかった) with the present form.
+
+Examples:
+  1. undefined
+     undefined
+  2. undefined
+     undefined
+  3. undefined
+     undefined
+  4. undefined
+     undefined
+============================================================
+✓ Approved
+
+   progress: 40/81 | passed=40 failed=0
+{
+  "explanation": "The pattern 〜がほしい expresses a desire for specific objects or tangible things (nouns), not actions or abstract concepts. This distinction is critical because learners often confuse it with 〜たい (which handles actions). For example, you would say \"I want a book\" (本がほしい) but not \"I want to read\" (読みたい). The pattern always requires a noun phrase before がほしい and functions as a direct desire statement for physical items.",
+  "examples": [
+    {
+      "japanese": "新しいカメラがほしいです。",
+      "english": "I want a new camera."
+    },
+    {
+      "japanese": "誕生日にケーキがほしいです。",
+      "english": "I want cake for my birthday."
+    },
+    {
+      "japanese": "朝のコーヒーがほしいです。",
+      "english": "I want morning coffee."
+    },
+    {
+      "japanese": "パンがほしいです。",
+      "english": "I want bread."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜がほしい (ga hoshii)
+Level: JLPT N5
+Meaning: want (something)
+============================================================
+The pattern 〜がほしい expresses a desire for specific objects or tangible things (nouns), not actions or abstract concepts. This distinction is critical because learners often confuse it with 〜たい (which handles actions). For example, you would say "I want a book" (本がほしい) but not "I want to read" (読みたい). The pattern always requires a noun phrase before がほしい and functions as a direct desire statement for physical items.
+
+Examples:
+  1. 新しいカメラがほしいです。
+     I want a new camera.
+  2. 誕生日にケーキがほしいです。
+     I want cake for my birthday.
+  3. 朝のコーヒーがほしいです。
+     I want morning coffee.
+  4. パンがほしいです。
+     I want bread.
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜をください pattern functions as a direct request for an object or service, where the speaker explicitly asks for something to be given to them. Its core nuance emphasizes the speaker's intention to receive the item (literally 'I'll have' or 'please give me'), making it ideal for polite service interactions like ordering food, drinks, or items in shops. Unlike commands that use 〜ください for actions, this pattern specifically targets physical objects or services, not abstract concepts or people.\n\nThis pattern has no overlapping meanings with other Japanese constructions in the database, which is why learners often encounter it in isolation. It differs from patterns like 〜に (for direction) or 〜で (for location) because it never uses particles after the object noun—it directly links the requested item to the action of giving. This simplicity makes it a foundational pattern for beginners to practice real-world requests without confusing additional particles.\n\nLearners typically first encounter 〜をください in everyday service contexts like cafes, restaurants, or grocery stores. For example, they might hear it when ordering coffee, asking for a menu, or requesting a small item like a single piece of bread. This practical usage helps beginners build confidence in making simple, polite requests without needing complex grammar.\n\nA critical caveat is that quantities must follow the object without a particle (e.g., 二つください, not 二つのください). Beginners often mistakenly add particles like に or で after quantities, or forget the を particle entirely. Another common mistake is using ください with verbs instead of nouns (e.g., 'コーヒーをください' is correct, but 'コーヒーを飲んでください' would be a different pattern for a request about action). Always ensure the object is a noun and the quantity is a simple number (one/two) to avoid confusion.",
+  "examples": [
+    {
+      "japanese": "コーヒーをください",
+      "english": "Please give me coffee."
+    },
+    {
+      "japanese": "パンを一つください",
+      "english": "Please give me one piece of bread."
+    },
+    {
+      "japanese": "味噌汁をください",
+      "english": "Please give me miso soup."
+    },
+    {
+      "japanese": "レモンを二つください",
+      "english": "Please give me two lemons."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜をください (o kudasai)
+Level: JLPT N5
+Meaning: please give me (something); I'll have
+============================================================
+The 〜をください pattern functions as a direct request for an object or service, where the speaker explicitly asks for something to be given to them. Its core nuance emphasizes the speaker's intention to receive the item (literally 'I'll have' or 'please give me'), making it ideal for polite service interactions like ordering food, drinks, or items in shops. Unlike commands that use 〜ください for actions, this pattern specifically targets physical objects or services, not abstract concepts or people.
+
+This pattern has no overlapping meanings with other Japanese constructions in the database, which is why learners often encounter it in isolation. It differs from patterns like 〜に (for direction) or 〜で (for location) because it never uses particles after the object noun—it directly links the requested item to the action of giving. This simplicity makes it a foundational pattern for beginners to practice real-world requests without confusing additional particles.
+
+Learners typically first encounter 〜をください in everyday service contexts like cafes, restaurants, or grocery stores. For example, they might hear it when ordering coffee, asking for a menu, or requesting a small item like a single piece of bread. This practical usage helps beginners build confidence in making simple, polite requests without needing complex grammar.
+
+A critical caveat is that quantities must follow the object without a particle (e.g., 二つください, not 二つのください). Beginners often mistakenly add particles like に or で after quantities, or forget the を particle entirely. Another common mistake is using ください with verbs instead of nouns (e.g., 'コーヒーをください' is correct, but 'コーヒーを飲んでください' would be a different pattern for a request about action). Always ensure the object is a noun and the quantity is a simple number (one/two) to avoid confusion.
+
+Examples:
+  1. コーヒーをください
+     Please give me coffee.
+  2. パンを一つください
+     Please give me one piece of bread.
+  3. 味噌汁をください
+     Please give me miso soup.
+  4. レモンを二つください
+     Please give me two lemons.
+============================================================
+✓ Approved
+
+{
+  "explanation": "The 〜てください pattern functions as a polite instruction that directly requests someone to perform a specific action, carrying a softer tone than imperative forms but still implying the speaker expects compliance. Unlike questions (e.g., 〜か), it’s a clear command that the speaker believes the listener can fulfill without hesitation. This pattern is distinct from other polite forms like 〜てくれませんか (a more tentative request) or 〜てほしい (a desire), as it focuses on actionable tasks rather than wishes or passive situations.\n\nThis pattern is closely related to the basic verb conjugation system but operates at a higher politeness level. It does not overlap with negative constructions (e.g., 〜ないでください for prohibitions) or abstract concepts (e.g., 〜いです for states). Crucially, it always requires a concrete action verb in the te-form, making it ideal for simple, physical tasks rather than internal feelings or ongoing processes.\n\nLearners typically encounter 〜てください in everyday interactions where they need to request straightforward help from strangers or service providers—like asking someone to sit, close a window, or drink water. These situations often arise in practical contexts such as asking a friend for assistance, interacting with store staff, or handling minor household tasks.\n\nA key caveat is that beginners frequently confuse 〜てください with negative forms (e.g., 〜ないでください) or use it for abstract ideas (e.g., 'be happy'). It only applies to observable actions, not states or emotions. Additionally, learners might accidentally use it with verbs requiring a different politeness level (e.g., 〜ください alone for services) without the te-form, which would be grammatically incorrect.",
+  "examples": [
+    {
+      "japanese": "この椅子に座ってください",
+      "english": "Please sit on this chair."
+    },
+    {
+      "japanese": "窓を閉めてください",
+      "english": "Please close the window."
+    },
+    {
+      "japanese": "水を飲んでください",
+      "english": "Please drink water."
+    },
+    {
+      "japanese": "この道を歩いてください",
+      "english": "Please walk this path."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜てください (te kudasai)
+Level: JLPT N5
+Meaning: please (do)
+============================================================
+The 〜てください pattern functions as a polite instruction that directly requests someone to perform a specific action, carrying a softer tone than imperative forms but still implying the speaker expects compliance. Unlike questions (e.g., 〜か), it’s a clear command that the speaker believes the listener can fulfill without hesitation. This pattern is distinct from other polite forms like 〜てくれませんか (a more tentative request) or 〜てほしい (a desire), as it focuses on actionable tasks rather than wishes or passive situations.
+
+This pattern is closely related to the basic verb conjugation system but operates at a higher politeness level. It does not overlap with negative constructions (e.g., 〜ないでください for prohibitions) or abstract concepts (e.g., 〜いです for states). Crucially, it always requires a concrete action verb in the te-form, making it ideal for simple, physical tasks rather than internal feelings or ongoing processes.
+
+Learners typically encounter 〜てください in everyday interactions where they need to request straightforward help from strangers or service providers—like asking someone to sit, close a window, or drink water. These situations often arise in practical contexts such as asking a friend for assistance, interacting with store staff, or handling minor household tasks.
+
+A key caveat is that beginners frequently confuse 〜てください with negative forms (e.g., 〜ないでください) or use it for abstract ideas (e.g., 'be happy'). It only applies to observable actions, not states or emotions. Additionally, learners might accidentally use it with verbs requiring a different politeness level (e.g., 〜ください alone for services) without the te-form, which would be grammatically incorrect.
+
+Examples:
+  1. この椅子に座ってください
+     Please sit on this chair.
+  2. 窓を閉めてください
+     Please close the window.
+  3. 水を飲んでください
+     Please drink water.
+  4. この道を歩いてください
+     Please walk this path.
+============================================================
+✓ Approved
+
+{
+  "explanation": "This pattern forms a polite request to avoid a specific action, literally translating to 'please don't [verb]'. It’s softer than the more formal 〜てはいけません construction, making it suitable for everyday situations where you want to gently discourage an action without sounding strict. The politeness level is higher than direct prohibitions but lower than absolute commands.\n\nUnlike the prohibitive 〜てはいけません (e.g., 'You must not eat in the classroom'), 〜ないでください emphasizes a polite suggestion rather than a strict rule. It also differs from the informal 〜ないで form (e.g., 見ないで), which drops ください and is used in casual speech but lacks the polite request nuance.\n\nBeginners typically encounter this pattern in classroom settings (e.g., teachers giving instructions), family interactions (e.g., parents telling kids not to do something), or social situations like asking someone not to make noise.\n\nA common mistake is forgetting that ください must be included for the polite request—omitting it creates the informal 〜ないで form (e.g., 見ないで), which is less polite. Learners might also confuse it with other patterns like 〜ないで (the informal version) or mix up particles like で vs. に.",
+  "examples": [
+    {
+      "japanese": "机の上に物を置かないでください。",
+      "english": "Please don't put things on the desk."
+    },
+    {
+      "japanese": "ここに座らないでください。",
+      "english": "Please don't sit here."
+    },
+    {
+      "japanese": "電話をしないでください。",
+      "english": "Please don't make phone calls."
+    },
+    {
+      "japanese": "見ないでください。",
+      "english": "Please don't look."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜ないでください (naide kudasai)
+Level: JLPT N5
+Meaning: please don't (do)
+============================================================
+This pattern forms a polite request to avoid a specific action, literally translating to 'please don't [verb]'. It’s softer than the more formal 〜てはいけません construction, making it suitable for everyday situations where you want to gently discourage an action without sounding strict. The politeness level is higher than direct prohibitions but lower than absolute commands.
+
+Unlike the prohibitive 〜てはいけません (e.g., 'You must not eat in the classroom'), 〜ないでください emphasizes a polite suggestion rather than a strict rule. It also differs from the informal 〜ないで form (e.g., 見ないで), which drops ください and is used in casual speech but lacks the polite request nuance.
+
+Beginners typically encounter this pattern in classroom settings (e.g., teachers giving instructions), family interactions (e.g., parents telling kids not to do something), or social situations like asking someone not to make noise.
+
+A common mistake is forgetting that ください must be included for the polite request—omitting it creates the informal 〜ないで form (e.g., 見ないで), which is less polite. Learners might also confuse it with other patterns like 〜ないで (the informal version) or mix up particles like で vs. に.
+
+Examples:
+  1. 机の上に物を置かないでください。
+     Please don't put things on the desk.
+  2. ここに座らないでください。
+     Please don't sit here.
+  3. 電話をしないでください。
+     Please don't make phone calls.
+  4. 見ないでください。
+     Please don't look.
+============================================================
+✓ Approved
+
+{
+  "explanation": "This pattern expresses permission or approval for an action without implying obligation, allowing the speaker to perform the action while maintaining a sense of possibility or acceptability.",
+  "relation_to_other_patterns": "Since this pattern has no overlapping meanings in standard Japanese usage, learners do not confuse it with other structures like 〜ても (which is a different grammatical pattern).",
+  "when_encountered": "Beginners typically practice this pattern when learning to ask for minor permissions in daily life, such as using objects or doing small tasks at home or school.",
+  "common_mistakes": "Crucially, adding ですか transforms it into a question for permission, while the pattern without ですか functions as a statement. A common mistake is forgetting the て form, which would make the sentence grammatically incorrect."
+}
+{
+  "explanation": "The 〜てもいい pattern is a polite way to express permission in Japanese. When you want to ask if an action is allowed, you form the sentence by taking a verb's te-form and adding てもいい. This structure is used to request permission without sounding demanding, making it a natural choice for casual or polite interactions.\n\nSince the database lists no other meanings for this pattern, it functions exclusively as a permission marker. Learners should not confuse it with other patterns like 〜ことができる (to be able to), which expresses ability rather than permission. This pattern is specifically designed for asking if something is permitted, not for stating capability.\n\nNew Japanese learners typically encounter 〜てもいい in basic textbooks, language learning apps, or when practicing classroom etiquette. For example, students might use it when asking if they can borrow a textbook or take a short break during class.\n\nA key caveat is that learners must use the verb's te-form correctly. For instance, saying \"ペンをつかもいいですか\" (incorrect) instead of \"ペンをつかってもいいですか\" (correct) is a common mistake. Additionally, remember to add ですか for questions, and polite refusals are often handled with phrases like すみません、ちょっと… rather than using the pattern.",
+  "examples": [
+    "Japanese: このペンをつかってもいいですか。 English: May I use this pen?",
+    "Japanese: 遅く寝てもいいですか。 English: May I sleep late?",
+    "Japanese: この本を読んでもいいですか。 English: May I read this book?",
+    "Japanese: コーヒーを飲んでもいいですか。 English: May I drink coffee?"
+  ]
+}
+
+============================================================
+Pattern: 〜てもいい (te mo ii)
+Level: JLPT N5
+Meaning: may; it's okay to
+============================================================
+The 〜てもいい pattern is a polite way to express permission in Japanese. When you want to ask if an action is allowed, you form the sentence by taking a verb's te-form and adding てもいい. This structure is used to request permission without sounding demanding, making it a natural choice for casual or polite interactions.
+
+Since the database lists no other meanings for this pattern, it functions exclusively as a permission marker. Learners should not confuse it with other patterns like 〜ことができる (to be able to), which expresses ability rather than permission. This pattern is specifically designed for asking if something is permitted, not for stating capability.
+
+New Japanese learners typically encounter 〜てもいい in basic textbooks, language learning apps, or when practicing classroom etiquette. For example, students might use it when asking if they can borrow a textbook or take a short break during class.
+
+A key caveat is that learners must use the verb's te-form correctly. For instance, saying "ペンをつかもいいですか" (incorrect) instead of "ペンをつかってもいいですか" (correct) is a common mistake. Additionally, remember to add ですか for questions, and polite refusals are often handled with phrases like すみません、ちょっと… rather than using the pattern.
+
+Examples:
+  1. undefined
+     undefined
+  2. undefined
+     undefined
+  3. undefined
+     undefined
+  4. undefined
+     undefined
+============================================================
+✓ Approved
+
+   progress: 45/81 | passed=45 failed=0
+{
+  "explanation": "The 〜てはいけません pattern expresses a strong, rule-based prohibition where an action is strictly forbidden under all circumstances. Unlike weaker suggestions (e.g., 〜べき), it emphasizes mandatory restrictions that cannot be negotiated, making it ideal for formal contexts like school policies or public regulations. This pattern carries a tone of authority and is used to define clear boundaries in structured environments.\n\nUnlike simple negation (e.g., 〜ない), which describes a general absence of action, 〜てはいけません specifies a rule-driven prohibition. It also differs from the casual contraction 〜ちゃいけない, which is used in informal speech but lacks the formal weight of the polite 〜てはいけません. For example, \"You must not eat\" (食べてはいけません) is a strict rule, while \"You can't eat\" (食べちゃいけない) implies a more flexible or conditional restriction.\n\nLearners commonly encounter this pattern in school rules (e.g., \"must not talk loudly during lectures\"), public place regulations (e.g., \"must not smoke in this area\"), and household guidelines (e.g., \"must not play music after 10 PM\"). These contexts typically involve non-negotiable expectations communicated through formal instructions.\n\nA key caveat is that learners often omit the は particle after the verb stem (e.g., \"座てはいけません\" instead of \"座ってはいけません\"), which makes the sentence grammatically incorrect. Additionally, this pattern applies only to mandatory prohibitions—not optional advice—so learners might mistakenly use it for suggestions (e.g., \"You should not eat\" instead of \"You must not eat\").",
+  "examples": [
+    {
+      "japanese": "ここに座ってはいけません",
+      "english": "You must not sit here."
+    },
+    {
+      "japanese": "食べてはいけません",
+      "english": "You must not eat."
+    },
+    {
+      "japanese": "休んではいけません",
+      "english": "You must not rest."
+    },
+    {
+      "japanese": "本を読んではいけません",
+      "english": "You must not read books."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜てはいけない (te wa ikenai)
+Level: JLPT N5
+Meaning: must not; may not
+============================================================
+The 〜てはいけません pattern expresses a strong, rule-based prohibition where an action is strictly forbidden under all circumstances. Unlike weaker suggestions (e.g., 〜べき), it emphasizes mandatory restrictions that cannot be negotiated, making it ideal for formal contexts like school policies or public regulations. This pattern carries a tone of authority and is used to define clear boundaries in structured environments.
+
+Unlike simple negation (e.g., 〜ない), which describes a general absence of action, 〜てはいけません specifies a rule-driven prohibition. It also differs from the casual contraction 〜ちゃいけない, which is used in informal speech but lacks the formal weight of the polite 〜てはいけません. For example, "You must not eat" (食べてはいけません) is a strict rule, while "You can't eat" (食べちゃいけない) implies a more flexible or conditional restriction.
+
+Learners commonly encounter this pattern in school rules (e.g., "must not talk loudly during lectures"), public place regulations (e.g., "must not smoke in this area"), and household guidelines (e.g., "must not play music after 10 PM"). These contexts typically involve non-negotiable expectations communicated through formal instructions.
+
+A key caveat is that learners often omit the は particle after the verb stem (e.g., "座てはいけません" instead of "座ってはいけません"), which makes the sentence grammatically incorrect. Additionally, this pattern applies only to mandatory prohibitions—not optional advice—so learners might mistakenly use it for suggestions (e.g., "You should not eat" instead of "You must not eat").
+
+Examples:
+  1. ここに座ってはいけません
+     You must not sit here.
+  2. 食べてはいけません
+     You must not eat.
+  3. 休んではいけません
+     You must not rest.
+  4. 本を読んではいけません
+     You must not read books.
+============================================================
+✓ Approved
+
+{
+  "explanation": "This grammar pattern expresses a strong necessity that must be fulfilled without choice—often due to external rules, safety, or practical requirements rather than personal preference. It emphasizes obligation that is non-negotiable, such as legal mandates, social customs, or health guidelines. Unlike softer obligations (e.g., 〜べき), this structure conveys a hard requirement where failure to comply has consequences. The nuance lies in its formality: なければならない feels slightly more official than なくてはいけない, but both carry the same core meaning of 'must' in this context.\n\nThis pattern is distinct from other obligation expressions like 〜べき (which implies advice or recommendation) or 〜ないとダメ (which focuses on negative outcomes). Crucially, it does not indicate personal will or optional choices—it only describes what is objectively required. For example, saying 'I must eat breakfast' (朝食を食べなければなりません) implies no flexibility, whereas 'I should eat breakfast' (朝食を食べるべき) suggests a suggestion with room for discretion.\n\nBeginner learners typically encounter this pattern in daily contexts like school rules, health instructions, or social norms. For instance, they might hear it in classroom rules ('You must finish homework by 5 p.m.') or public service announcements ('You must wear masks indoors'). It often appears in situations where actions have immediate practical consequences, such as time management or safety procedures.\n\nA key caveat is that this pattern does not imply 'it's easy'—it highlights unavoidable necessity. Learners commonly mistake it for 'it's important' (which uses 〜べき) or confuse it with negative imperatives (e.g., 〜ない have to). Also, polite forms end in なりません / いけません, but the pattern itself is always used in the same grammatical structure regardless of formality level.",
+  "examples": [
+    {
+      "japanese": "朝食を食べなければなりません",
+      "english": "I must eat breakfast."
+    },
+    {
+      "japanese": "お手洗いを済ませなくてはいけません",
+      "english": "I have to use the restroom."
+    },
+    {
+      "japanese": "飲み物を飲まなければなりません",
+      "english": "I must drink something."
+    },
+    {
+      "japanese": "10時に出発しなければなりません",
+      "english": "I have to leave at 10."
+    }
+  ]
+}
+
+============================================================
+Pattern: 〜なければならない / 〜なくてはいけない (nakereba naranai / nakute wa ikenai)
+Level: JLPT N5
+Meaning: must; have to
+============================================================
+This grammar pattern expresses a strong necessity that must be fulfilled without choice—often due to external rules, safety, or practical requirements rather than personal preference. It emphasizes obligation that is non-negotiable, such as legal mandates, social customs, or health guidelines. Unlike softer obligations (e.g., 〜べき), this structure conveys a hard requirement where failure to comply has consequences. The nuance lies in its formality: なければならない feels slightly more official than なくてはいけない, but both carry the same core meaning of 'must' in this context.
+
+This pattern is distinct from other obligation expressions like 〜べき (which implies advice or recommendation) or 〜ないとダメ (which focuses on negative outcomes). Crucially, it does not indicate personal will or optional choices—it only describes what is objectively required. For example, saying 'I must eat breakfast' (朝食を食べなければなりません) implies no flexibility, whereas 'I should eat breakfast' (朝食を食べるべき) suggests a suggestion with room for discretion.
+
+Beginner learners typically encounter this pattern in daily contexts like school rules, health instructions, or social norms. For instance, they might hear it in classroom rules ('You must finish homework by 5 p.m.') or public service announcements ('You must wear masks indoors'). It often appears in situations where actions have immediate practical consequences, such as time management or safety procedures.
+
+A key caveat is that this pattern does not imply 'it's easy'—it highlights unavoidable necessity. Learners commonly mistake it for 'it's important' (which uses 〜べき) or confuse it with negative imperatives (e.g., 〜ない have to). Also, polite forms end in なりません / いけません, but the pattern itself is always used in the same grammatical structure regardless of formality level.
+
+Examples:
+  1. 朝食を食べなければなりません
+     I must eat breakfast.
+  2. お手洗いを済ませなくてはいけません
+     I have to use the restroom.
+  3. 飲み物を飲まなければなりません
+     I must drink something.
+  4. 10時に出発しなければなりません
+     I have to leave at 10.
+============================================================
+✓ Approved
+
